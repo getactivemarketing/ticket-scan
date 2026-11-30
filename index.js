@@ -2467,15 +2467,14 @@ app.get('/api/admin/alerts', authenticateAdmin, async (req, res) => {
         pa.id,
         pa.event_id,
         pa.triggered_price,
-        pa.triggered_at,
-        pa.email_sent,
+        pa.sent_at,
         u.email as user_email,
         w.event_name,
         w.target_price
       FROM price_alerts pa
       JOIN users u ON pa.user_id = u.id
       JOIN watchlist w ON pa.watchlist_id = w.id
-      ORDER BY pa.triggered_at DESC
+      ORDER BY pa.sent_at DESC
       LIMIT $1 OFFSET $2
     `, [limit, offset]);
 
