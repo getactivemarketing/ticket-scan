@@ -1,1 +1,37 @@
-[]
+[
+  {
+    "id": "2026-12-01-twitter-fees",
+    "platform": "twitter",
+    "scheduledTime": "2026-12-01T09:00:00-05:00",
+    "text": "The ticket price isn't the final price. Fees can show up late enough to make a cheap seat look suspicious. Check the all-in total before you get attached. Just checked -- ticketscan.io",
+    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-01-twitter-fees.png"]
+  },
+  {
+    "id": "2026-12-01-threads-ticket-checklist",
+    "platform": "threads",
+    "scheduledTime": "2026-12-01T09:30:00-05:00",
+    "text": "Before buying a ticket, check the exact section and row, the delivery date, the all-in total, and whether the listing is speculative. Five minutes here can save a very annoying email later. ticketscan.io",
+    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-01-threads-ticket-checklist.png"]
+  },
+  {
+    "id": "2026-12-01-instagram-metlife-guide",
+    "platform": "instagram",
+    "scheduledTime": "2026-12-01T11:00:00-05:00",
+    "text": "MetLife Stadium gets World Cup 2026 matches, and the venue itself is worth studying before you shop. Check the section map, understand the sightline tradeoffs, and confirm the entry details for your event. The stadium guide is at ticketscan.io. ⚽🏟️\n\n#WorldCup2026 #MetLifeStadium #TicketTips #NJEvents #TicketScan",
+    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-01-instagram-metlife-guide.png"]
+  },
+  {
+    "id": "2026-12-01-twitter-speculative-listings",
+    "platform": "twitter",
+    "scheduledTime": "2026-12-01T13:00:00-05:00",
+    "text": "A listing can look perfectly real and still be speculative. Check whether the seller has the ticket in hand, when delivery happens, and what the platform promises if the listing falls apart. ticketscan.io",
+    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-01-twitter-speculative-listings.png"]
+  },
+  {
+    "id": "2026-12-01-twitter-onsale-checklist",
+    "platform": "twitter",
+    "scheduledTime": "2026-12-01T17:00:00-05:00",
+    "text": "Onsale time is easy to forget until the good seats are gone. Save the date, check whether there's a presale, and sign in early. TicketScan shows event and onsale details in one place. ticketscan.io",
+    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-01-twitter-onsale-checklist.png"]
+  }
+]

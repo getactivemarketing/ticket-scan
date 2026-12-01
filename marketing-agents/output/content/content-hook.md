@@ -1,9 +1,9 @@
-## Today's Content Hook — 2026-10-26
-**Topic:** The FIFA World Cup 2026 Early Ticket Draw entry window is open through October 31 at 11 a.m. ET, according to the Seattle host-city guide.
-**Angle:** A last-call consumer checklist for fans deciding whether to enter the draw, what information to have ready, and how to compare official ticket routes with resale listings and buyer protections.
-**Target keyword:** World Cup 2026 ticket draw October 2026
+## Today's Content Hook — 2026-12-01
+**Topic:** The first ticket-sales phase for the 2027 FIFA Women's World Cup in Brazil begins today and runs through December 8, with registration required through FIFA's official website.
+**Angle:** A practical first-sales-window checklist: confirm the official route, understand whether you are buying a match, a package, or entering a request process, save the confirmation, and compare any later resale listing against the exact event and buyer protections.
+**Target keyword:** 2027 Women's World Cup tickets December 2026
 **Content type:** Blog post / social snippet / email hook
 **Priority:** High
 
-**Source:** https://www.seattlefwc26.org/destination/matches
-**Official context:** https://inside.fifa.com/organisation/media-releases/second-phase-ticket-sales-world-cup-26-now-open
+**Source:** https://www.socceramerica.com/2027-womens-world-cup-first-phase-of-ticket-sales-begins-today/
+**Additional coverage:** https://m.dongqiudi.com/en/news/292871

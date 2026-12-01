@@ -3,6 +3,20 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { worldCupVenues } from '@/data/worldcup';
 
+// Some legacy World Cup venue research predates the current product status.
+// Keep public copy honest at render time until the underlying research can be
+// rewritten: TicketScan currently lists events and onsale dates, but does not
+// provide price alerts or a cross-platform price spread.
+function sanitizeVenueCopy(text: string): string {
+  return text
+    .replace(/\bset (?:a |your )?(?:free )?(?:TicketScan )?price alert\b[^.]*\.?/gi, 'Check the event page for onsale details.')
+    .replace(/\b(?:compare|comparing) (?:all-in )?prices? across [^.]*? through TicketScan\b/gi, 'Compare the all-in total on the seller sites')
+    .replace(/\b(?:compare|comparing) prices? on [^.]*? through TicketScan\b/gi, 'Compare the all-in total on the seller sites')
+    .replace(/\bTicketScan shows the all-in spread side by side\b/gi, 'Compare the all-in total on the seller site')
+    .replace(/\blet the platforms compete for your buy\b/gi, 'verify the seller\'s current inventory and checkout total')
+    .replace(/\bthrough TicketScan\b/gi, 'on the seller sites');
+}
+
 interface Props {
   params: Promise<{ stadium: string }>;
 }
@@ -53,6 +67,7 @@ export default async function StadiumPage({ params }: Props) {
   }
 
   const countryFlag = venue.country === 'USA' ? '🇺🇸' : venue.country === 'Canada' ? '🇨🇦' : '🇲🇽';
+  const publicDescription = sanitizeVenueCopy(venue.description);
 
   // Lowest advertised get-in price across ALL sections. The first dollar figure
   // in each section's range is that tier's floor, so we scan for the true minimum
@@ -82,7 +97,7 @@ export default async function StadiumPage({ params }: Props) {
     '@type': 'StadiumOrArena',
     '@id': `https://www.ticketscan.io/world-cup-2026/${stadium}#place`,
     name: venue.name,
-    description: venue.description,
+    description: publicDescription,
     url: `https://www.ticketscan.io/world-cup-2026/${venue.slug}`,
     address: {
       '@type': 'PostalAddress',
@@ -187,7 +202,7 @@ export default async function StadiumPage({ params }: Props) {
             {/* About */}
             <div className="bg-white rounded-xl p-8 shadow-sm">
               <h2 className="text-2xl font-bold text-gray-900 mb-4">About {venue.name}</h2>
-              <p className="text-gray-600 leading-relaxed">{venue.description}</p>
+              <p className="text-gray-600 leading-relaxed">{publicDescription}</p>
             </div>
 
             {/* Seating Sections */}
@@ -201,7 +216,7 @@ export default async function StadiumPage({ params }: Props) {
                   >
                     <div>
                       <p className="font-bold text-gray-900">{section.name}</p>
-                      <p className="text-gray-600 text-sm">{section.description}</p>
+                      <p className="text-gray-600 text-sm">{sanitizeVenueCopy(section.description)}</p>
                     </div>
                     <div className="text-right">
                       <p className="font-bold text-green-600">{section.priceRange}</p>
@@ -222,7 +237,7 @@ export default async function StadiumPage({ params }: Props) {
                 {venue.ticketTips.map((tip, idx) => (
                   <li key={idx} className="flex items-start gap-3">
                     <span className="text-green-500 text-xl">✓</span>
-                    <span className="text-gray-600">{tip}</span>
+                    <span className="text-gray-600">{sanitizeVenueCopy(tip)}</span>
                   </li>
                 ))}
               </ul>

@@ -90,10 +90,10 @@ That's the entire job we built TicketScan to do.
 
   {
     slug: 'best-time-to-buy-concert-tickets',
-    title: 'Best Time to Buy Concert Tickets: A Data-Driven Guide',
-    excerpt: 'Discover the optimal timing for purchasing concert tickets based on price trends and industry patterns. Save hundreds on your next show.',
+    title: 'Best Time to Buy Concert Tickets: A Practical Guide',
+    excerpt: 'A practical guide to onsale timing, presales, seat selection, and comparing the final checkout total before you buy.',
     category: 'guides',
-    tags: ['concert tickets', 'ticket buying tips', 'save money', 'price trends'],
+    tags: ['concert tickets', 'ticket buying tips', 'save money', 'onsale timing'],
     author: 'Ticket Scan Team',
     publishedAt: '2026-01-02',
     readTime: 8,
