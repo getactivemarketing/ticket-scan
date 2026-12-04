@@ -19,3 +19,7 @@
 ## October 24, 2026
 
 - Added [2026-10-24-msg.md](refresh-proposals/2026-10-24-msg.md), proposing official event-specific seating-chart and visit-planning guidance for `/venues/msg`, plus a correction to the product-capability wording.
+
+## December 4, 2026
+
+- Added [2026-12-04-barclays-center.md](refresh-proposals/2026-12-04-barclays-center.md), proposing a correction to the invalid price-tracking claim on `/venues/barclays-center`, plus official bag, security-screening, cash-free concession, and event-planning guidance.
