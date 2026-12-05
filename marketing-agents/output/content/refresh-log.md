@@ -23,3 +23,7 @@
 ## December 4, 2026
 
 - Added [2026-12-04-barclays-center.md](refresh-proposals/2026-12-04-barclays-center.md), proposing a correction to the invalid price-tracking claim on `/venues/barclays-center`, plus official bag, security-screening, cash-free concession, and event-planning guidance.
+
+## December 5, 2026
+
+- Added [2026-12-05-camp-randall-stadium.md](refresh-proposals/2026-12-05-camp-randall-stadium.md), proposing a correction to the invalid price-tracking claim on `/venues/camp-randall-stadium`, plus official Wisconsin Athletics parking, shuttle, and event-day travel guidance.

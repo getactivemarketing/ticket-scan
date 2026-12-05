@@ -1,8 +1,8 @@
-## Today's Content Hook — 2026-12-04
-**Topic:** ZZ Top's April 12, 2027 show at Montgomery Performing Arts Centre has its public onsale today, December 4, at 10:00 a.m. Central.
-**Angle:** Use the event as a practical onsale-day reminder: confirm the official event page, note the presale/public-onsale distinction, and compare the all-in total before checkout. TicketScan can help readers find the event and its onsale details without pretending to predict prices.
-**Target keyword:** ZZ Top Montgomery tickets
+## Today's Content Hook — 2026-12-05
+**Topic:** Forrest Frank's 2027 “The Jesus Generation World Tour” is opening its first ticket windows next week; Ticketmaster lists a VIP package presale on December 9 at 10:00 a.m. ET for the Columbus date, while the artist's tour page is collecting on-sale notifications.
+**Angle:** Make this a presale-prep explainer: verify the exact city and venue, note whether a window is VIP, artist, venue, or public sale, and compare the all-in total and delivery terms before checkout. TicketScan can help readers find event and onsale information without making price predictions.
+**Target keyword:** Forrest Frank 2027 tour tickets
 **Content type:** Social snippet / timely event hook
-**Priority:** Medium
+**Priority:** High
 
-**Verification:** [Montgomery Performing Arts Centre official event listing](https://mpaconline.org/2476-2/) and [Ticketmaster event page](https://www.ticketmaster.com/event/20006579F70C51E2).
+**Verification:** [Forrest Frank official tour page](https://forrestfrank.com/pages/tour) and [Ticketmaster Columbus event page](https://www.ticketmaster.com/event/05006583DF50BACC).
