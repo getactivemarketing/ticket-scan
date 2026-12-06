@@ -27,3 +27,7 @@
 ## December 5, 2026
 
 - Added [2026-12-05-camp-randall-stadium.md](refresh-proposals/2026-12-05-camp-randall-stadium.md), proposing a correction to the invalid price-tracking claim on `/venues/camp-randall-stadium`, plus official Wisconsin Athletics parking, shuttle, and event-day travel guidance.
+
+## December 6, 2026
+
+- Sunday copy review completed for the Dec. 1–3 blog drafts and Dec. 4–5 refresh proposals. No source files were edited; all reviewed copy stays within the current event-discovery, onsale, venue, delivery, and checkout claims.

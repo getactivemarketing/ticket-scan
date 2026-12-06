@@ -1,8 +1,13 @@
-## Today's Content Hook — 2026-12-05
-**Topic:** Forrest Frank's 2027 “The Jesus Generation World Tour” is opening its first ticket windows next week; Ticketmaster lists a VIP package presale on December 9 at 10:00 a.m. ET for the Columbus date, while the artist's tour page is collecting on-sale notifications.
-**Angle:** Make this a presale-prep explainer: verify the exact city and venue, note whether a window is VIP, artist, venue, or public sale, and compare the all-in total and delivery terms before checkout. TicketScan can help readers find event and onsale information without making price predictions.
-**Target keyword:** Forrest Frank 2027 tour tickets
-**Content type:** Social snippet / timely event hook
+## Today's Content Hook — 2026-12-06
+
+**Topic:** The Eagles have extended their Sphere Las Vegas residency again, with additional March 2027 dates and an artist presale signup now available.
+
+**Angle:** Use the announcement for a presale-prep explainer: distinguish the artist presale from other seller windows, confirm the exact date and venue, check whether a package includes lodging or admission only, and compare delivery and final checkout terms. TicketScan can help readers find the event and onsale information; the official Eagles, Sphere, and seller pages remain the source of truth.
+
+**Target keyword:** Eagles Sphere Las Vegas tickets 2027
+
+**Content type:** Blog post / social snippet
+
 **Priority:** High
 
-**Verification:** [Forrest Frank official tour page](https://forrestfrank.com/pages/tour) and [Ticketmaster Columbus event page](https://www.ticketmaster.com/event/05006583DF50BACC).
+**Verification:** [Eagles announcement](https://eagles.com/blogs/news), [Sphere Eagles event page](https://thesphere.com/shows/eagles), and [Ticketmaster event listing](https://www.ticketmaster.com/eagles-live-at-sphere-las-vegas-03-26-2027/event/1700654C9E598994). Presale routes and times can differ, so verify the current event page before publishing exact timing.
