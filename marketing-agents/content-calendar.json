@@ -68,5 +68,40 @@
     "scheduledTime": "2026-12-05T17:00:00-05:00",
     "text": "A resale listing can look polished and still be speculative. Check whether the seller has the ticket, when delivery happens, and what the platform promises if the listing falls apart. ticketscan.io",
     "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-05-twitter-speculative.png"]
+  },
+  {
+    "id": "2026-12-07-twitter-fees",
+    "platform": "twitter",
+    "scheduledTime": "2026-12-07T09:00:00-05:00",
+    "text": "The number on the listing is not the number you pay. Check the all-in total before you get attached to a seat. Ticket fees love a late plot twist. ticketscan.io",
+    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-07-twitter-fees.png"]
+  },
+  {
+    "id": "2026-12-07-threads-listing-check",
+    "platform": "threads",
+    "scheduledTime": "2026-12-07T09:30:00-05:00",
+    "text": "A resale listing can look polished and still be speculative. Check whether the seller has the ticket, when delivery happens, and what the platform promises if the listing falls apart. ticketscan.io",
+    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-07-threads-listing-check.png"]
+  },
+  {
+    "id": "2026-12-07-instagram-metlife-guide",
+    "platform": "instagram",
+    "scheduledTime": "2026-12-07T11:00:00-05:00",
+    "text": "MetLife Stadium is hosting 2026 World Cup matches, so the section map matters before you shop. Check the seating tiers, plan your entry, and sort out transit before match day turns the area into a very large group project. The guide is at ticketscan.io. ⚽🏟️\n\n#WorldCup2026 #MetLifeStadium #TicketTips #NJEvents #TicketScan",
+    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-07-instagram-metlife-guide.png"]
+  },
+  {
+    "id": "2026-12-07-twitter-presale",
+    "platform": "twitter",
+    "scheduledTime": "2026-12-07T13:00:00-05:00",
+    "text": "Presales are easy to miss, then somehow everyone else has the code. Save the onsale date, check the presale window, and log in early. TicketScan puts those event details in one place. ticketscan.io",
+    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-07-twitter-presale.png"]
+  },
+  {
+    "id": "2026-12-07-twitter-speculative",
+    "platform": "twitter",
+    "scheduledTime": "2026-12-07T17:00:00-05:00",
+    "text": "A resale listing can look polished and still be speculative. Check whether the seller has the ticket, when delivery happens, and what the platform promises if the listing falls apart. ticketscan.io",
+    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-07-twitter-speculative.png"]
   }
 ]

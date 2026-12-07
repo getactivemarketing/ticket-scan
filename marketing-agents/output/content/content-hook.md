@@ -1,13 +1,13 @@
-## Today's Content Hook — 2026-12-06
+## Today's Content Hook — 2026-12-07
 
-**Topic:** The Eagles have extended their Sphere Las Vegas residency again, with additional March 2027 dates and an artist presale signup now available.
+**Topic:** The first sales phase for the 2027 FIFA Women’s World Cup in Brazil closes December 8, and FIFA’s next individual-ticket phases are still to be announced. The final draw is scheduled for December 11.
 
-**Angle:** Use the announcement for a presale-prep explainer: distinguish the artist presale from other seller windows, confirm the exact date and venue, check whether a package includes lodging or admission only, and compare delivery and final checkout terms. TicketScan can help readers find the event and onsale information; the official Eagles, Sphere, and seller pages remain the source of truth.
+**Angle:** Help fans avoid treating a package window, an individual-ticket sale, and resale inventory as the same product. Explain what to verify before the deadline: the sales phase, match or package, host city, seat category, delivery terms, and official purchase route. TicketScan can help readers find the event and onsale information; FIFA’s ticket page remains the source of truth for availability and terms.
 
-**Target keyword:** Eagles Sphere Las Vegas tickets 2027
+**Target keyword:** Women’s World Cup 2027 tickets after December 8
 
-**Content type:** Blog post / social snippet
+**Content type:** Blog post / social snippet / email hook
 
 **Priority:** High
 
-**Verification:** [Eagles announcement](https://eagles.com/blogs/news), [Sphere Eagles event page](https://thesphere.com/shows/eagles), and [Ticketmaster event listing](https://www.ticketmaster.com/eagles-live-at-sphere-las-vegas-03-26-2027/event/1700654C9E598994). Presale routes and times can differ, so verify the current event page before publishing exact timing.
+**Verification:** [FIFA sales phases](https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/articles/womens-world-cup-2027-sales-phases), [FIFA Brazil 2027 ticket page](https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/tickets), and [FIFA’s tournament information](https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027). Sales windows and inventory can change; confirm the live terms before publishing exact timing.
