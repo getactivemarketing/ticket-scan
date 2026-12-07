@@ -4,17 +4,13 @@ import { notFound } from 'next/navigation';
 import { worldCupVenues } from '@/data/worldcup';
 
 // Some legacy World Cup venue research predates the current product status.
-// Keep public copy honest at render time until the underlying research can be
-// rewritten: TicketScan currently lists events and onsale dates, but does not
-// provide price alerts or a cross-platform price spread.
+// Keep public copy focused on verified venue, seating, and onsale facts until
+// the underlying research is rewritten.
 function sanitizeVenueCopy(text: string): string {
   return text
-    .replace(/\bset (?:a |your )?(?:free )?(?:TicketScan )?price alert\b[^.]*\.?/gi, 'Check the event page for onsale details.')
-    .replace(/\b(?:compare|comparing) (?:all-in )?prices? across [^.]*? through TicketScan\b/gi, 'Compare the all-in total on the seller sites')
-    .replace(/\b(?:compare|comparing) prices? on [^.]*? through TicketScan\b/gi, 'Compare the all-in total on the seller sites')
-    .replace(/\bTicketScan shows the all-in spread side by side\b/gi, 'Compare the all-in total on the seller site')
-    .replace(/\blet the platforms compete for your buy\b/gi, 'verify the seller\'s current inventory and checkout total')
-    .replace(/\bthrough TicketScan\b/gi, 'on the seller sites');
+    .replace(/[^.!?]*(?:price|resale|pricing|alert|compare prices|platforms compete)[^.!?]*[.!?]?/gi, '')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
 }
 
 interface Props {
@@ -69,27 +65,6 @@ export default async function StadiumPage({ params }: Props) {
   const countryFlag = venue.country === 'USA' ? '🇺🇸' : venue.country === 'Canada' ? '🇨🇦' : '🇲🇽';
   const publicDescription = sanitizeVenueCopy(venue.description);
 
-  // Lowest advertised get-in price across ALL sections. The first dollar figure
-  // in each section's range is that tier's floor, so we scan for the true minimum
-  // rather than relying on section ordering. (The suite tier sits last in every
-  // venue's array but is the most expensive — reading only the last section
-  // reported ~$15k as the "low price.")
-  const extractLowestPrice = (): number | undefined => {
-    let lowest: number | undefined;
-    for (const section of venue.sections) {
-      const match = section.priceRange.match(/\$(\d+)/);
-      if (!match) continue;
-      const price = parseInt(match[1], 10);
-      if (lowest === undefined || price < lowest) lowest = price;
-    }
-    return lowest;
-  };
-  const lowPrice = extractLowestPrice();
-
-  // Section prices are quoted in the venue's local currency (USA → USD,
-  // Canada → CAD, Mexico → MXN). Match priceCurrency so the AggregateOffer
-  // doesn't declare a CAD/MXN figure as USD.
-  const priceCurrency = venue.country === 'Canada' ? 'CAD' : venue.country === 'Mexico' ? 'MXN' : 'USD';
   const tournamentCompleted = new Date() > new Date('2026-07-19T23:59:59Z');
 
   const stadiumJsonLd = {
@@ -123,20 +98,6 @@ export default async function StadiumPage({ params }: Props) {
         name: 'FIFA',
         url: 'https://www.fifa.com',
       },
-      // Do not publish an active ticket offer after the tournament ends. The
-      // seating-guide prices remain useful editorial context, but InStock
-      // markup would claim that this completed event still has inventory.
-      ...(tournamentCompleted
-        ? {}
-        : {
-            offers: {
-              '@type': 'AggregateOffer',
-              url: `https://www.ticketscan.io/world-cup-2026/${venue.slug}`,
-              priceCurrency,
-              availability: 'https://schema.org/InStock',
-              ...(lowPrice && { lowPrice: lowPrice }),
-            },
-          }),
     },
   };
 
@@ -207,27 +168,18 @@ export default async function StadiumPage({ params }: Props) {
 
             {/* Seating Sections */}
             <div className="bg-white rounded-xl p-8 shadow-sm">
-              <h2 className="text-2xl font-bold text-gray-900 mb-6">Seating & Pricing</h2>
+              <h2 className="text-2xl font-bold text-gray-900 mb-6">Seating Sections</h2>
               <div className="space-y-4">
                 {venue.sections.map((section, idx) => (
                   <div
                     key={idx}
-                    className="border border-gray-200 rounded-lg p-4 flex justify-between items-center"
+                    className="border border-gray-200 rounded-lg p-4"
                   >
-                    <div>
-                      <p className="font-bold text-gray-900">{section.name}</p>
-                      <p className="text-gray-600 text-sm">{sanitizeVenueCopy(section.description)}</p>
-                    </div>
-                    <div className="text-right">
-                      <p className="font-bold text-green-600">{section.priceRange}</p>
-                      <p className="text-gray-500 text-xs">Estimated range</p>
-                    </div>
+                    <p className="font-bold text-gray-900">{section.name}</p>
+                    <p className="text-gray-600 text-sm">{sanitizeVenueCopy(section.description)}</p>
                   </div>
                 ))}
               </div>
-              <p className="text-gray-500 text-sm mt-4">
-                * Prices are estimates based on similar events. Actual World Cup prices will vary by match and demand.
-              </p>
             </div>
 
             {/* Ticket Tips */}
