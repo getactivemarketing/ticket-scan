@@ -1,13 +1,10 @@
-## Today's Content Hook — 2026-12-07
-
-**Topic:** The first sales phase for the 2027 FIFA Women’s World Cup in Brazil closes December 8, and FIFA’s next individual-ticket phases are still to be announced. The final draw is scheduled for December 11.
-
-**Angle:** Help fans avoid treating a package window, an individual-ticket sale, and resale inventory as the same product. Explain what to verify before the deadline: the sales phase, match or package, host city, seat category, delivery terms, and official purchase route. TicketScan can help readers find the event and onsale information; FIFA’s ticket page remains the source of truth for availability and terms.
-
-**Target keyword:** Women’s World Cup 2027 tickets after December 8
-
-**Content type:** Blog post / social snippet / email hook
-
+## Today's Content Hook — 2026-12-08
+**Topic:** The December presale pile-up: Foo Fighters' 2027 Take Cover Tour opens artist presales today, with the general sale scheduled for December 10; Bruno Mars has also announced newly added European dates with an artist presale on December 10 and general sale on December 11.
+**Angle:** Use the rush to explain how fans can compare the exact event, seat type, delivery terms, and final checkout total across official and resale routes without treating a countdown timer like a financial emergency.
+**Target keyword:** how to buy concert tickets during a presale
+**Content type:** Blog post / social snippet
 **Priority:** High
 
-**Verification:** [FIFA sales phases](https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/articles/womens-world-cup-2027-sales-phases), [FIFA Brazil 2027 ticket page](https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/tickets), and [FIFA’s tournament information](https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027). Sales windows and inventory can change; confirm the live terms before publishing exact timing.
+**Sources:**
+- [Ticketmaster: Foo Fighters announce 2027 tour and ticket info](https://blog.ticketmaster.com/foo-fighters-2027-tour/)
+- [Allianz Arena: Bruno Mars concert announcement](https://allianz-arena.com/en/news/2026/12/bruno-mars-concert-at-the-allianz-arena-on-11-july-2027)
