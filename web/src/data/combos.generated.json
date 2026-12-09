@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T11:11:48.932Z",
+  "generatedAt": "2026-12-09T11:13:25.558Z",
   "threshold": 5,
   "combos": [
     {
@@ -124,11 +124,6 @@
     },
     {
       "city": "las-vegas",
-      "category": "concerts",
-      "eventCount": 50
-    },
-    {
-      "city": "las-vegas",
       "category": "family",
       "eventCount": 50
     },
@@ -289,11 +284,6 @@
     },
     {
       "city": "seattle",
-      "category": "comedy",
-      "eventCount": 50
-    },
-    {
-      "city": "seattle",
       "category": "concerts",
       "eventCount": 50
     },
@@ -348,6 +338,11 @@
       "eventCount": 49
     },
     {
+      "city": "las-vegas",
+      "category": "concerts",
+      "eventCount": 49
+    },
+    {
       "city": "newark",
       "category": "concerts",
       "eventCount": 49
@@ -358,12 +353,17 @@
       "eventCount": 49
     },
     {
-      "city": "san-francisco",
-      "category": "concerts",
+      "city": "seattle",
+      "category": "comedy",
       "eventCount": 49
     },
     {
       "city": "chicago",
+      "category": "concerts",
+      "eventCount": 48
+    },
+    {
+      "city": "san-francisco",
       "category": "concerts",
       "eventCount": 48
     },
@@ -378,6 +378,11 @@
       "eventCount": 47
     },
     {
+      "city": "dallas",
+      "category": "comedy",
+      "eventCount": 47
+    },
+    {
       "city": "new-york",
       "category": "concerts",
       "eventCount": 46
@@ -388,19 +393,14 @@
       "eventCount": 46
     },
     {
-      "city": "dallas",
+      "city": "los-angeles",
       "category": "comedy",
-      "eventCount": 45
+      "eventCount": 43
     },
     {
       "city": "new-york",
       "category": "comedy",
-      "eventCount": 44
-    },
-    {
-      "city": "los-angeles",
-      "category": "comedy",
-      "eventCount": 42
+      "eventCount": 43
     },
     {
       "city": "miami",
@@ -420,7 +420,7 @@
     {
       "city": "new-york",
       "category": "theater",
-      "eventCount": 36
+      "eventCount": 38
     },
     {
       "city": "detroit",
@@ -438,11 +438,6 @@
       "eventCount": 33
     },
     {
-      "city": "atlanta",
-      "category": "nba",
-      "eventCount": 32
-    },
-    {
       "city": "boston",
       "category": "nba",
       "eventCount": 32
@@ -456,6 +451,11 @@
       "city": "washington-dc",
       "category": "nba",
       "eventCount": 32
+    },
+    {
+      "city": "atlanta",
+      "category": "nba",
+      "eventCount": 31
     },
     {
       "city": "los-angeles",
@@ -573,11 +573,6 @@
       "eventCount": 26
     },
     {
-      "city": "toronto",
-      "category": "family",
-      "eventCount": 26
-    },
-    {
       "city": "chicago",
       "category": "nhl",
       "eventCount": 25
@@ -590,6 +585,11 @@
     {
       "city": "las-vegas",
       "category": "nhl",
+      "eventCount": 25
+    },
+    {
+      "city": "toronto",
+      "category": "family",
       "eventCount": 25
     },
     {
@@ -618,14 +618,14 @@
       "eventCount": 21
     },
     {
-      "city": "new-york",
-      "category": "family",
+      "city": "chicago",
+      "category": "theater",
       "eventCount": 19
     },
     {
-      "city": "chicago",
-      "category": "theater",
-      "eventCount": 17
+      "city": "new-york",
+      "category": "family",
+      "eventCount": 19
     },
     {
       "city": "orlando",
@@ -633,14 +633,14 @@
       "eventCount": 17
     },
     {
-      "city": "new-orleans",
+      "city": "chicago",
       "category": "festivals",
       "eventCount": 15
     },
     {
-      "city": "chicago",
+      "city": "new-orleans",
       "category": "festivals",
-      "eventCount": 14
+      "eventCount": 15
     },
     {
       "city": "phoenix",
@@ -653,14 +653,14 @@
       "eventCount": 11
     },
     {
-      "city": "chicago",
-      "category": "family",
-      "eventCount": 10
-    },
-    {
       "city": "las-vegas",
       "category": "festivals",
       "eventCount": 10
+    },
+    {
+      "city": "chicago",
+      "category": "family",
+      "eventCount": 9
     },
     {
       "city": "orlando",
