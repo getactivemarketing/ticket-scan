@@ -31,3 +31,7 @@
 ## December 6, 2026
 
 - Sunday copy review completed for the Dec. 1–3 blog drafts and Dec. 4–5 refresh proposals. No source files were edited; all reviewed copy stays within the current event-discovery, onsale, venue, delivery, and checkout claims.
+
+## December 11, 2026
+
+- Added [2026-12-11-united-center.md](refresh-proposals/2026-12-11-united-center.md), proposing removal of the unavailable TicketScan tracking claim from `/venues/united-center` and addition of official United Center bag, screening, and locker guidance.
