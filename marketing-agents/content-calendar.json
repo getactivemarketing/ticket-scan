@@ -139,4 +139,39 @@
     "text": "Before buying a resale ticket, look at the delivery date. If the seller does not have the ticket yet, that is useful information, not a footnote. ticketscan.io",
     "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-09-twitter-speculative.png"]
   }
+  ,{
+    "id": "2026-12-12-twitter-fees",
+    "platform": "twitter",
+    "scheduledTime": "2026-12-12T09:00:00-05:00",
+    "text": "The seat map is not the bill. Check the all-in total before you decide Section 112 is \"a steal.\" Ticket fees love arriving after you’ve emotionally adopted the seat. ticketscan.io",
+    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-12-twitter-fees.png"]
+  },
+  {
+    "id": "2026-12-12-threads-delivery",
+    "platform": "threads",
+    "scheduledTime": "2026-12-12T09:30:00-05:00",
+    "text": "I keep seeing resale listings with a delivery date weeks away. That doesn’t automatically make them bad, but it does mean you should read the platform’s delivery terms before paying. Five minutes of checking beats a support email later. ticketscan.io",
+    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-12-threads-delivery.png"]
+  },
+  {
+    "id": "2026-12-12-instagram-kia-guide",
+    "platform": "instagram",
+    "scheduledTime": "2026-12-12T11:00:00-05:00",
+    "text": "Kia Center is easy to underestimate on a generic map. Check the event-specific layout, note whether you’re in the lower bowl or upper level, and plan your entrance before you arrive. The venue guide is at ticketscan.io. 🏀🎟️\n\n#KiaCenter #OrlandoEvents #TicketTips #VenueGuide #TicketScan",
+    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-12-instagram-kia-guide.png"]
+  },
+  {
+    "id": "2026-12-12-twitter-presale",
+    "platform": "twitter",
+    "scheduledTime": "2026-12-12T13:00:00-05:00",
+    "text": "Wednesday onsale? Put the presale time in your calendar too. The window can open before general sale, and \"I’ll remember\" is how good seats become a history lesson. TicketScan shows the dates. ticketscan.io",
+    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-12-twitter-presale.png"]
+  },
+  {
+    "id": "2026-12-12-twitter-speculative",
+    "platform": "twitter",
+    "scheduledTime": "2026-12-12T17:00:00-05:00",
+    "text": "Resale listing says \"mobile transfer\" but delivery is next month? Read that line twice. A listing can be real and still not be in the seller’s hands yet. ticketscan.io",
+    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-12-twitter-speculative.png"]
+  }
 ]

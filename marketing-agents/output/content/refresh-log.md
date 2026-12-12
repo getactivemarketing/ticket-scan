@@ -35,3 +35,7 @@
 ## December 11, 2026
 
 - Added [2026-12-11-united-center.md](refresh-proposals/2026-12-11-united-center.md), proposing removal of the unavailable TicketScan tracking claim from `/venues/united-center` and addition of official United Center bag, screening, and locker guidance.
+
+## December 12, 2026
+
+- Added [2026-12-12-kia-center.md](refresh-proposals/2026-12-12-kia-center.md), proposing removal of the unavailable TicketScan tracking claim from `/venues/kia-center` and addition of official event-specific seating-map guidance.

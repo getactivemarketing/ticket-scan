@@ -1,10 +1,11 @@
-## Today's Content Hook — 2026-12-11
-**Topic:** The FIFA Intercontinental Cup is in its Qatar finale: the Challenger Cup is scheduled for December 12, followed by the final on December 16 at Ahmad Bin Ali Stadium. FIFA's official ticket page is still directing fans to ticket information for the tournament.
-**Angle:** A quick consumer guide for international-match buyers: use the official FIFA ticket route first, confirm the exact venue and local kickoff time, check delivery/access rules, and compare the all-in total before paying anywhere else. TicketScan can help fans find the event and its onsale information; it should not imply live price tracking or price alerts.
-**Target keyword:** FIFA Intercontinental Cup 2026 tickets
+## Today's Content Hook — 2026-12-12
+**Topic:** Saturday's ticket-heavy sports slate includes the 2026 MLS Playoffs Conference Final, Charlotte FC vs. Columbus Crew at Bank of America Stadium, while Netflix's newly reported U.S. rights deal for the 2030 and 2034 men's World Cups is putting soccer back in the general-news cycle.
+**Angle:** A consumer explainer separating today's buy decision from the headline noise: verify the exact match, venue, kickoff time, seller, delivery method, and all-in total before checkout. TicketScan can help fans find events and onsale information; it should not imply live price tracking or price alerts.
+**Target keyword:** MLS Conference Final tickets Charlotte 2026
 **Content type:** Social snippet / timely blog hook
 **Priority:** High
 
 **Sources:**
-- [FIFA Intercontinental Cup 2026 match schedule](https://tickets.fifa.com/tournament-organisation/news/match-schedule-announced-ntercontinental-cup-qatar-2026)
-- [FIFA tickets and hospitality](https://www.fifa.com/tickets/)
+- [Ticketmaster sports listings for December 12, 2026](https://www.ticketmaster.com/discover/sports?page=8&tm_link=tm_home_b_10004)
+- [AP: Netflix wins U.S. broadcast rights to the 2030 and 2034 men's World Cups](https://apnews.com/article/a6b8a97a87f50a16f09a32ae26b90735)
+- [Axios: Netflix outbids rivals for men's World Cup rights](https://www.axios.com/2026/12/11/netflix-mens-world-cup-rights-2030-2034)
