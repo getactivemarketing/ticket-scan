@@ -1,11 +1,21 @@
-## Today's Content Hook — 2026-12-12
-**Topic:** Saturday's ticket-heavy sports slate includes the 2026 MLS Playoffs Conference Final, Charlotte FC vs. Columbus Crew at Bank of America Stadium, while Netflix's newly reported U.S. rights deal for the 2030 and 2034 men's World Cups is putting soccer back in the general-news cycle.
-**Angle:** A consumer explainer separating today's buy decision from the headline noise: verify the exact match, venue, kickoff time, seller, delivery method, and all-in total before checkout. TicketScan can help fans find events and onsale information; it should not imply live price tracking or price alerts.
-**Target keyword:** MLS Conference Final tickets Charlotte 2026
-**Content type:** Social snippet / timely blog hook
+## Today's Content Hook — 2026-12-13
+
+**Topic:** A federal judge declined on Dec. 11 to block Washington, D.C.'s RESALE Act before it begins applying on January 1, 2027. The law caps most covered resale markups at 10% above the original all-in ticket price, permits a separate resale-marketplace fee of up to 10%, and requires disclosure of the original purchase price.
+
+**Angle:** “The ticket law is changing, but the checkout checklist is not.” Explain what the D.C. law does, what it does not guarantee, and why buyers should still compare the exact event, seat, delivery terms, buyer protection, and final total. Keep the piece useful outside D.C. without implying that the law applies nationwide.
+
+**Target keyword:** Washington DC ticket resale law 2027
+
+**Content type:** Blog post / social snippet / email hook
+
 **Priority:** High
 
+**Why now:** The ruling is fresh, the law is scheduled to apply on January 1, and holiday buyers are already making plans for 2027 concerts and sporting events.
+
+**Product-safe CTA:** Find the event and check onsale information on TicketScan, then verify the seller's current terms and final checkout total.
+
 **Sources:**
-- [Ticketmaster sports listings for December 12, 2026](https://www.ticketmaster.com/discover/sports?page=8&tm_link=tm_home_b_10004)
-- [AP: Netflix wins U.S. broadcast rights to the 2030 and 2034 men's World Cups](https://apnews.com/article/a6b8a97a87f50a16f09a32ae26b90735)
-- [Axios: Netflix outbids rivals for men's World Cup rights](https://www.axios.com/2026/12/11/netflix-mens-world-cup-rights-2030-2034)
+
+- [D.C. Law 26-181, official D.C. Code](https://code.dccouncil.gov/us/dc/council/laws/26-181)
+- [D.C. Council summary and January 1, 2027 applicability](https://dccouncil.gov/council-gives-final-approval-to-resale-act-regulating-ticket-sales-and-capping-ticket-resale-prices/)
+- [Federal court ruling, GovInfo PDF](https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_26-cv-03620/pdf/USCOURTS-dcd-1_26-cv-03620-0.pdf)
