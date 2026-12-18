@@ -39,3 +39,7 @@
 ## December 12, 2026
 
 - Added [2026-12-12-kia-center.md](refresh-proposals/2026-12-12-kia-center.md), proposing removal of the unavailable TicketScan tracking claim from `/venues/kia-center` and addition of official event-specific seating-map guidance.
+
+## December 18, 2026
+
+- Added [2026-12-18-td-garden.md](refresh-proposals/2026-12-18-td-garden.md), proposing removal of the unavailable TicketScan tracking claim from `/venues/td-garden` and addition of official bag-policy, transit, and event-specific seating guidance.
