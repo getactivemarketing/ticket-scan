@@ -124,10 +124,10 @@ export default function WorldCup2026Page() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
-                href="/dashboard?keyword=world+cup+2026"
+                href="/world-cup-2026#schedule"
                 className="bg-white text-green-700 px-8 py-4 rounded-lg font-bold text-lg hover:bg-green-50 transition-colors"
               >
-                Browse WC 2026 Events
+                Browse the match archive
               </Link>
               <Link
                 href="#schedule"

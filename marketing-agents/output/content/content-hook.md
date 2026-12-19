@@ -1,8 +1,8 @@
-## Today's Content Hook — 2026-12-18
-**Topic:** The UK introduced a Resale of Tickets Bill on December 15, proposing a cap on resale prices, limits on resale fees and quantities, and new compliance duties for ticket platforms.
-**Angle:** Explain what the proposal could mean for ordinary fans, then give US readers the practical version they can use today: compare the primary and resale route, check the all-in total, confirm delivery and transfer rules, and avoid listings that do not clearly identify the seller or seat details. TicketScan can own the “what to check before checkout” angle without claiming live price tracking.
-**Target keyword:** UK ticket resale bill 2026
-**Content type:** Social snippet / news explainer
+## Today's Content Hook — 2026-12-19
+**Topic:** PBR Houston is at Toyota Center on December 19–20, 2026, with a Saturday 7:00 PM show and Sunday 2:00 PM show.
+**Angle:** Use the event as a practical “before you go” hook: compare the event setup and seating chart, confirm mobile-ticket delivery, and check Toyota Center’s bag and entry rules before heading downtown. TicketScan can help fans find the event and the venue guide; the official event page remains the source of truth for availability and event-specific details.
+**Target keyword:** PBR Houston tickets December 2026
+**Content type:** Venue page update / social snippet
 **Priority:** Medium
 
-**Source:** [UK House of Commons written statement on the Resale of Tickets Bill](https://commonsbusiness.parliament.uk/Document/109815/Pdf?subType=Standard#page=1)
+**Source:** https://www.toyotacenter.com/events/detail/pbr-2026
