@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:10:43.482Z",
+  "generatedAt": "2026-12-20T11:11:12.212Z",
   "threshold": 5,
   "combos": [
     {
@@ -214,6 +214,11 @@
     },
     {
       "city": "newark",
+      "category": "concerts",
+      "eventCount": 50
+    },
+    {
+      "city": "newark",
       "category": "theater",
       "eventCount": 50
     },
@@ -235,6 +240,11 @@
     {
       "city": "philadelphia",
       "category": "comedy",
+      "eventCount": 50
+    },
+    {
+      "city": "philadelphia",
+      "category": "concerts",
       "eventCount": 50
     },
     {
@@ -326,11 +336,6 @@
       "city": "washington-dc",
       "category": "theater",
       "eventCount": 50
-    },
-    {
-      "city": "chicago",
-      "category": "concerts",
-      "eventCount": 49
     },
     {
       "city": "milwaukee",
@@ -338,16 +343,6 @@
       "eventCount": 49
     },
     {
-      "city": "newark",
-      "category": "concerts",
-      "eventCount": 49
-    },
-    {
-      "city": "philadelphia",
-      "category": "concerts",
-      "eventCount": 49
-    },
-    {
       "city": "phoenix",
       "category": "concerts",
       "eventCount": 49
@@ -358,12 +353,7 @@
       "eventCount": 49
     },
     {
-      "city": "los-angeles",
-      "category": "concerts",
-      "eventCount": 48
-    },
-    {
-      "city": "new-york",
+      "city": "chicago",
       "category": "concerts",
       "eventCount": 48
     },
@@ -371,6 +361,11 @@
       "city": "washington-dc",
       "category": "concerts",
       "eventCount": 48
+    },
+    {
+      "city": "los-angeles",
+      "category": "concerts",
+      "eventCount": 47
     },
     {
       "city": "new-orleans",
@@ -394,6 +389,11 @@
     },
     {
       "city": "new-york",
+      "category": "concerts",
+      "eventCount": 46
+    },
+    {
+      "city": "new-york",
       "category": "comedy",
       "eventCount": 44
     },
@@ -405,7 +405,7 @@
     {
       "city": "washington-dc",
       "category": "nhl",
-      "eventCount": 44
+      "eventCount": 43
     },
     {
       "city": "miami",
@@ -419,28 +419,18 @@
     },
     {
       "city": "detroit",
-      "category": "comedy",
-      "eventCount": 36
+      "category": "theater",
+      "eventCount": 37
     },
     {
       "city": "detroit",
-      "category": "theater",
+      "category": "comedy",
       "eventCount": 36
     },
     {
       "city": "new-york",
       "category": "nhl",
       "eventCount": 34
-    },
-    {
-      "city": "atlanta",
-      "category": "nba",
-      "eventCount": 31
-    },
-    {
-      "city": "denver",
-      "category": "nba",
-      "eventCount": 31
     },
     {
       "city": "orlando",
@@ -451,6 +441,16 @@
       "city": "washington-dc",
       "category": "nba",
       "eventCount": 31
+    },
+    {
+      "city": "atlanta",
+      "category": "nba",
+      "eventCount": 30
+    },
+    {
+      "city": "denver",
+      "category": "nba",
+      "eventCount": 30
     },
     {
       "city": "brooklyn",
@@ -473,11 +473,6 @@
       "eventCount": 28
     },
     {
-      "city": "dallas",
-      "category": "nba",
-      "eventCount": 28
-    },
-    {
       "city": "new-york",
       "category": "nba",
       "eventCount": 28
@@ -486,6 +481,11 @@
       "city": "toronto",
       "category": "nba",
       "eventCount": 28
+    },
+    {
+      "city": "dallas",
+      "category": "nba",
+      "eventCount": 27
     },
     {
       "city": "detroit",
@@ -548,18 +548,8 @@
       "eventCount": 24
     },
     {
-      "city": "milwaukee",
-      "category": "comedy",
-      "eventCount": 24
-    },
-    {
       "city": "new-orleans",
       "category": "nba",
-      "eventCount": 24
-    },
-    {
-      "city": "phoenix",
-      "category": "comedy",
       "eventCount": 24
     },
     {
@@ -583,13 +573,13 @@
       "eventCount": 23
     },
     {
-      "city": "newark",
+      "city": "milwaukee",
       "category": "comedy",
       "eventCount": 23
     },
     {
       "city": "newark",
-      "category": "nhl",
+      "category": "comedy",
       "eventCount": 23
     },
     {
@@ -598,8 +588,8 @@
       "eventCount": 23
     },
     {
-      "city": "toronto",
-      "category": "nhl",
+      "city": "phoenix",
+      "category": "comedy",
       "eventCount": 23
     },
     {
@@ -608,24 +598,29 @@
       "eventCount": 22
     },
     {
+      "city": "newark",
+      "category": "nhl",
+      "eventCount": 22
+    },
+    {
+      "city": "toronto",
+      "category": "nhl",
+      "eventCount": 22
+    },
+    {
+      "city": "chicago",
+      "category": "theater",
+      "eventCount": 20
+    },
+    {
       "city": "boston",
       "category": "nhl",
       "eventCount": 19
     },
     {
       "city": "chicago",
-      "category": "theater",
-      "eventCount": 19
-    },
-    {
-      "city": "chicago",
       "category": "festivals",
       "eventCount": 18
-    },
-    {
-      "city": "new-york",
-      "category": "family",
-      "eventCount": 17
     },
     {
       "city": "orlando",
@@ -638,14 +633,19 @@
       "eventCount": 15
     },
     {
-      "city": "toronto",
-      "category": "family",
-      "eventCount": 15
-    },
-    {
       "city": "phoenix",
       "category": "mlb",
       "eventCount": 14
+    },
+    {
+      "city": "toronto",
+      "category": "family",
+      "eventCount": 14
+    },
+    {
+      "city": "new-york",
+      "category": "family",
+      "eventCount": 13
     },
     {
       "city": "las-vegas",
@@ -658,16 +658,6 @@
       "eventCount": 9
     },
     {
-      "city": "chicago",
-      "category": "family",
-      "eventCount": 8
-    },
-    {
-      "city": "sacramento",
-      "category": "family",
-      "eventCount": 8
-    },
-    {
       "city": "atlanta",
       "category": "soccer",
       "eventCount": 7
@@ -675,6 +665,11 @@
     {
       "city": "boston",
       "category": "festivals",
+      "eventCount": 7
+    },
+    {
+      "city": "chicago",
+      "category": "family",
       "eventCount": 7
     },
     {
@@ -700,6 +695,11 @@
     {
       "city": "new-york",
       "category": "festivals",
+      "eventCount": 7
+    },
+    {
+      "city": "sacramento",
+      "category": "family",
       "eventCount": 7
     },
     {

@@ -1,8 +1,12 @@
-## Today's Content Hook — 2026-12-19
-**Topic:** PBR Houston is at Toyota Center on December 19–20, 2026, with a Saturday 7:00 PM show and Sunday 2:00 PM show.
-**Angle:** Use the event as a practical “before you go” hook: compare the event setup and seating chart, confirm mobile-ticket delivery, and check Toyota Center’s bag and entry rules before heading downtown. TicketScan can help fans find the event and the venue guide; the official event page remains the source of truth for availability and event-specific details.
-**Target keyword:** PBR Houston tickets December 2026
-**Content type:** Venue page update / social snippet
-**Priority:** Medium
+## Today's Content Hook — 2026-12-20
+**Topic:** FIFA says the third public sales phase for the 2027 Women's World Cup opens Monday, December 21 at 10:00 a.m. local time in Rio de Janeiro / 14:00 CET, with additional inventory for all 64 matches. FIFA also says more than one million tickets have already been sold.
+**Angle:** Give fans a practical “before the queue opens” checklist: use FIFA.com/tickets, convert the opening time correctly, confirm the exact match and venue, understand the ticket product, and avoid unauthorized social-media sellers. Link to TicketScan for event discovery and onsale details, then send readers to FIFA for the actual purchase.
+**Target keyword:** Women's World Cup 2027 tickets December 21
+**Content type:** Blog post / social snippet / email hook
+**Priority:** High
 
-**Source:** https://www.toyotacenter.com/events/detail/pbr-2026
+**Sources:**
+- [FIFA: Over one million FIFA Women's World Cup 2027 tickets sold](https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/articles/over-one-million-tickets-sold)
+- [FIFA ticketing FAQ: sales phases and opening times](https://gpcustomersupportfwwc2027.tickets.fifa.com/hc/en-gb/articles/40885116402205-2-When-will-the-FIFA-Women-s-World-Cup-Brazil-2027-sales-phases-open-and-close)
+
+**Status note:** Do not describe TicketScan as tracking ticket prices, showing price history, sending alerts, or making buy/wait recommendations.
