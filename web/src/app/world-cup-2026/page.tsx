@@ -421,8 +421,8 @@ export default function WorldCup2026Page() {
             <div className="flex gap-4">
               <div className="bg-green-100 text-green-600 w-10 h-10 rounded-full flex items-center justify-center font-bold flex-shrink-0">3</div>
               <div>
-                <h3 className="font-heading font-bold text-gray-900 mb-1">Set Onsale Alerts</h3>
-                <p className="text-gray-600">Don&apos;t keep checking back. Add an event to your watchlist and we&apos;ll email you when its presale or public onsale opens.</p>
+                <h3 className="font-heading font-bold text-gray-900 mb-1">Keep the Guides Handy</h3>
+                <p className="text-gray-600">Save the match archive and venue guides for seating sections, access details, and the next major tournament.</p>
               </div>
             </div>
             <div className="flex gap-4">

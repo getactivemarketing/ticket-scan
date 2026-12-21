@@ -1,5 +1,5 @@
-## Today's Content Hook — 2026-12-20
-**Topic:** FIFA says the third public sales phase for the 2027 Women's World Cup opens Monday, December 21 at 10:00 a.m. local time in Rio de Janeiro / 14:00 CET, with additional inventory for all 64 matches. FIFA also says more than one million tickets have already been sold.
+## Today's Content Hook — 2026-12-21
+**Topic:** FIFA's third public sales phase for the 2027 Women's World Cup opens Monday, December 21 at 10:00 a.m. local time in Rio de Janeiro / 14:00 CET, with additional inventory planned across all 64 matches. FIFA says more than one million tickets have already been sold across the first two sales phases and hospitality programme.
 **Angle:** Give fans a practical “before the queue opens” checklist: use FIFA.com/tickets, convert the opening time correctly, confirm the exact match and venue, understand the ticket product, and avoid unauthorized social-media sellers. Link to TicketScan for event discovery and onsale details, then send readers to FIFA for the actual purchase.
 **Target keyword:** Women's World Cup 2027 tickets December 21
 **Content type:** Blog post / social snippet / email hook

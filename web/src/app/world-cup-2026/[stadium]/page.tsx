@@ -212,11 +212,11 @@ export default async function StadiumPage({ params }: Props) {
               </Link>
             </div>
 
-            {/* Onsale Alert CTA */}
+            {/* Venue Guide CTA */}
             <div className="bg-white rounded-xl p-6 shadow-sm">
-              <h3 className="font-bold text-xl text-gray-900 mb-3">Get Onsale Alerts</h3>
+              <h3 className="font-bold text-xl text-gray-900 mb-3">Save the Venue Guide</h3>
               <p className="text-gray-600 mb-4 text-sm">
-                Add an event and we&apos;ll tell you when its presale or public onsale opens.
+                Keep seating sections, access details, and venue facts in one place for your next visit.
               </p>
               <Link
                 href="/register"

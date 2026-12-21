@@ -7,4 +7,11 @@ test('World Cup venue pages do not publish unsupported price or alert claims', a
 
   assert.doesNotMatch(source, /section\.priceRange|priceCurrency|AggregateOffer/);
   assert.doesNotMatch(source, /price alert|Estimated range|Seating & Pricing/i);
+  assert.doesNotMatch(source, /Get Onsale Alerts|we(?:'|&apos;)ll tell you when/i);
+});
+
+test('Completed World Cup hub does not promote past onsale alerts', async () => {
+  const source = await readFile(new URL('./page.tsx', import.meta.url), 'utf8');
+
+  assert.doesNotMatch(source, /Set Onsale Alerts|we(?:'|&apos;)ll email you when/i);
 });
