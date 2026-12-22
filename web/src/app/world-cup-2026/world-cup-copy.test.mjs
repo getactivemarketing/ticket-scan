@@ -15,3 +15,9 @@ test('Completed World Cup hub does not promote past onsale alerts', async () => 
 
   assert.doesNotMatch(source, /Set Onsale Alerts|we(?:'|&apos;)ll email you when/i);
 });
+
+test('Shared newsletter footer does not promote a completed event alert', async () => {
+  const source = await readFile(new URL('../../components/NewsletterSignup.tsx', import.meta.url), 'utf8');
+
+  assert.doesNotMatch(source, /Get Onsale Alerts|Hear the moment tickets go on sale/i);
+});

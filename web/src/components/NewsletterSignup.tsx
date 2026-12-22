@@ -45,9 +45,9 @@ export default function NewsletterSignup({ source = 'website', variant = 'card' 
   if (variant === 'footer') {
     return (
       <div className="w-full">
-        <h4 className="text-white font-semibold mb-3">Get Onsale Alerts</h4>
+        <h4 className="text-white font-semibold mb-3">Get Ticket Tips</h4>
         <p className="text-gray-400 text-sm mb-4">
-          Hear the moment tickets go on sale, including presales.
+          Event dates, venue guides, and practical buying tips—straight to your inbox.
         </p>
         {status === 'success' ? (
           <p className="text-green-400 text-sm">{message}</p>
