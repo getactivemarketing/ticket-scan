@@ -47,3 +47,7 @@
 ## December 19, 2026
 
 - Added [2026-12-19-toyota-center.md](refresh-proposals/2026-12-19-toyota-center.md), proposing removal of stale price-comparison and onsale-tracking claims from `/venues/toyota-center`, correction of the upper-section description, and addition of official seating-chart, mobile-ticket, bag-policy, no-reentry, and PBR Houston event guidance.
+
+## December 25, 2026
+
+- Added [2026-12-25-crypto-com-arena.md](refresh-proposals/2026-12-25-crypto-com-arena.md), proposing removal of the unavailable TicketScan tracking claim from `/venues/crypto-arena` and addition of official bag-policy, screening, and locker guidance timed to the Christmas Day Lakers event.
