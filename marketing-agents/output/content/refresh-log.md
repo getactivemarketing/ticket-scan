@@ -51,3 +51,7 @@
 ## December 25, 2026
 
 - Added [2026-12-25-crypto-com-arena.md](refresh-proposals/2026-12-25-crypto-com-arena.md), proposing removal of the unavailable TicketScan tracking claim from `/venues/crypto-arena` and addition of official bag-policy, screening, and locker guidance timed to the Christmas Day Lakers event.
+
+## December 26, 2026
+
+- Added [2026-12-26-mortgage-matchup-center.md](refresh-proposals/2026-12-26-mortgage-matchup-center.md), proposing removal of the unavailable TicketScan tracking claim from `/venues/footprint-center`, current-name/search-term clarification, and a reviewer-applied FAQ using official Phoenix Suns and Ticketmaster sources.

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T11:12:47.277Z",
+  "generatedAt": "2026-12-26T11:12:46.139Z",
   "threshold": 5,
   "combos": [
     {
@@ -400,7 +400,7 @@
     {
       "city": "new-york",
       "category": "theater",
-      "eventCount": 43
+      "eventCount": 44
     },
     {
       "city": "washington-dc",
@@ -463,11 +463,6 @@
       "eventCount": 28
     },
     {
-      "city": "san-francisco",
-      "category": "nba",
-      "eventCount": 28
-    },
-    {
       "city": "dallas",
       "category": "nba",
       "eventCount": 27
@@ -478,12 +473,7 @@
       "eventCount": 27
     },
     {
-      "city": "los-angeles",
-      "category": "nba",
-      "eventCount": 27
-    },
-    {
-      "city": "new-york",
+      "city": "san-francisco",
       "category": "nba",
       "eventCount": 27
     },
@@ -498,11 +488,6 @@
       "eventCount": 26
     },
     {
-      "city": "boston",
-      "category": "nba",
-      "eventCount": 26
-    },
-    {
       "city": "brooklyn",
       "category": "nba",
       "eventCount": 26
@@ -514,13 +499,28 @@
     },
     {
       "city": "los-angeles",
+      "category": "nba",
+      "eventCount": 26
+    },
+    {
+      "city": "los-angeles",
       "category": "nhl",
+      "eventCount": 26
+    },
+    {
+      "city": "new-york",
+      "category": "nba",
       "eventCount": 26
     },
     {
       "city": "phoenix",
       "category": "nba",
       "eventCount": 26
+    },
+    {
+      "city": "boston",
+      "category": "nba",
+      "eventCount": 25
     },
     {
       "city": "denver",
@@ -553,11 +553,6 @@
       "eventCount": 24
     },
     {
-      "city": "minneapolis",
-      "category": "nba",
-      "eventCount": 24
-    },
-    {
       "city": "phoenix",
       "category": "comedy",
       "eventCount": 24
@@ -565,6 +560,11 @@
     {
       "city": "miami",
       "category": "tennis",
+      "eventCount": 23
+    },
+    {
+      "city": "minneapolis",
+      "category": "nba",
       "eventCount": 23
     },
     {
@@ -618,6 +618,11 @@
       "eventCount": 18
     },
     {
+      "city": "chicago",
+      "category": "theater",
+      "eventCount": 18
+    },
+    {
       "city": "orlando",
       "category": "festivals",
       "eventCount": 17
@@ -654,7 +659,7 @@
     },
     {
       "city": "chicago",
-      "category": "theater",
+      "category": "family",
       "eventCount": 8
     },
     {
@@ -675,11 +680,6 @@
     {
       "city": "boston",
       "category": "festivals",
-      "eventCount": 7
-    },
-    {
-      "city": "chicago",
-      "category": "family",
       "eventCount": 7
     },
     {
