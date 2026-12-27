@@ -174,4 +174,39 @@
     "text": "Resale listing says \"mobile transfer\" but delivery is next month? Read that line twice. A listing can be real and still not be in the seller’s hands yet. ticketscan.io",
     "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-12-twitter-speculative.png"]
   }
+  ,{
+    "id": "2026-12-27-twitter-all-in-total",
+    "platform": "twitter",
+    "scheduledTime": "2026-12-27T09:00:00-05:00",
+    "text": "A $90 ticket can become a $118 ticket at checkout. The fee screen is where the plot twist lives, so check the all-in total before you get attached to the seat. ticketscan.io",
+    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-27-twitter-all-in-total.png"]
+  },
+  {
+    "id": "2026-12-27-threads-row-check",
+    "platform": "threads",
+    "scheduledTime": "2026-12-27T09:30:00-05:00",
+    "text": "The section gets all the attention, but the row matters too. Check the exact row, the view notes, and the all-in total before you decide a seat is worth it. ticketscan.io",
+    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-27-threads-row-check.png"]
+  },
+  {
+    "id": "2026-12-27-instagram-metlife-guide",
+    "platform": "instagram",
+    "scheduledTime": "2026-12-27T11:00:00-05:00",
+    "text": "MetLife Stadium seats 82,500, and Route 3 traffic has no sympathy. Before an event, check the section map, note your gate, and look at NJ Transit’s event-day train option from Secaucus to Meadowlands Station. The venue guide is at ticketscan.io. 🏟️\n\n#MetLifeStadium #NJEvents #TicketTips #VenueGuide #TicketScan",
+    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-27-instagram-metlife-guide.png"]
+  },
+  {
+    "id": "2026-12-27-twitter-presale-window",
+    "platform": "twitter",
+    "scheduledTime": "2026-12-27T13:00:00-05:00",
+    "text": "Onsale date saved? Add the presale window too. The code is useless if you remember it after the seats are gone. TicketScan shows event and onsale details in one place. ticketscan.io",
+    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-27-twitter-presale-window.png"]
+  },
+  {
+    "id": "2026-12-27-twitter-delivery-date",
+    "platform": "twitter",
+    "scheduledTime": "2026-12-27T17:00:00-05:00",
+    "text": "Mobile transfer next month? Read the delivery terms before paying. A listing can be real and still not be in the seller’s hands yet. ticketscan.io",
+    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-27-twitter-delivery-date.png"]
+  }
 ]

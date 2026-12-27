@@ -1,42 +1,43 @@
-# TicketScan Content Plan — Week of December 21, 2026
+# TicketScan content plan — week of December 28, 2026
 
 ## Editorial guardrails
 
-Keep every piece in TicketScan's supported lane: event discovery, verified onsale and presale information, venue guidance, and general ticket-buying hygiene. Do not claim live price tracking, price history, price-drop alerts, buy/wait calls, or TicketScan-derived price statistics. For every current sales phase, recheck the official event source before publication.
+Keep every piece in TicketScan's supported lane: event discovery, verified onsale and presale information, venue guidance, and general ticket-buying hygiene. Do not claim live price tracking, price history, price-drop alerts, buy/wait calls, or TicketScan-derived price statistics. For current events and sales windows, recheck the official event source before publication.
 
 ## Four blog topics
 
 | Day | Working title | Category | Primary keyword | Angle and required facts | CTA |
 |---|---|---|---|---|---|
-| Mon Dec 21 | **Women's World Cup 2027 Tickets: What Changes in the Third Sales Phase** | news | Women's World Cup 2027 tickets December 21 | Explain FIFA's 10:00 a.m. Rio / 14:00 CET opening, the availability claim for all 64 matches, the Visa presale closing time, and the difference between FIFA's official sale, supporter tickets, hospitality, and unauthorized resale. Link to the existing presale and package explainers without repeating them. | Check the event and onsale details on TicketScan, then buy only through FIFA.com/tickets or another clearly authorized route. |
-| Tue Dec 22 | **Buying Group Tickets Without Starting a Seat-Map Argument** | guides | how to buy tickets for a group | Cover headcount, adjacent seats, ticket limits, mobile transfer, accessibility needs, split orders, and the rule that the event-specific map beats a generic venue diagram. Use a short worksheet readers can copy. | Find the event and venue guide on TicketScan, then confirm the seller's current seat and transfer terms. |
-| Wed Dec 23 | **Last-Minute Holiday Event Tickets: The Delivery and Entry Checklist** | tips | last-minute holiday event tickets | Focus on mobile delivery timing, account setup, venue entry rules, ID requirements, bag policy, cancellation/postponement terms, and what to do when the listing is speculative. Keep “last-minute” about logistics, not a promise of a lower price. | Find the event on TicketScan and verify delivery, entry, and buyer-protection terms at checkout. |
-| Thu Dec 24 | **New Year's Eve Tickets: Six Details to Check Before You Buy** | comparisons | New Year's Eve tickets | Compare the exact date and start time, venue, admission type, age restrictions, assigned seating versus standing room, delivery deadline, and all-in total. Add a venue-guide internal-link path for city pages and event discovery. | Check New Year's Eve events and onsale details on TicketScan, then verify the final listing with the seller. |
+| Mon Dec 28 | **New Year's Eve Tickets: The Six Details That Decide Whether Your Night Works** | comparisons | New Year's Eve tickets | Compare exact date and start time, venue, admission type, age rules, assigned seating versus standing room, delivery deadline, and the final checkout total. Keep the piece practical for concerts, parties, and sports events. | Check New Year's Eve events and onsale details on TicketScan, then verify the current listing and seller terms before checkout. |
+| Tue Dec 29 | **How to Buy Tickets for a Group Without Splitting Everyone Up** | guides | how to buy tickets for a group | Cover headcount, adjacent seats, ticket limits, mobile transfer, accessibility needs, split orders, and why the event-specific seat map beats a generic venue diagram. Include a copyable group worksheet. | Find the event and venue guide on TicketScan, then confirm the seller's current seat and transfer terms. |
+| Wed Dec 30 | **Last-Minute Holiday Event Tickets: The Delivery and Entry Checklist** | tips | last-minute holiday event tickets | Focus on mobile delivery timing, account setup, venue entry rules, ID requirements, bag policy, cancellation or postponement terms, and speculative-listing warnings. “Last-minute” describes logistics, not a promise of lower cost. | Find the event on TicketScan and verify delivery, entry, and buyer-protection terms at checkout. |
+| Thu Dec 31 | **2027 Concert Presales: How to Use the January Lull Before the Queue Returns** | guides | January 2027 concert presales | Use the current holiday concert-calendar lull as the hook. Explain artist and venue sign-ups, time-zone conversion, account preparation, official-link checks, presale codes, ticket limits, and a two-reminder calendar system. Confirm the timing against each artist or venue before publishing. | Check upcoming onsale details on TicketScan, then confirm the official artist or venue sale page. |
 
 ## Topic gate
 
 | Candidate | Demand | Supply | TicketScan edge | Decision |
 |---|---|---|---|---|
-| Brazil 2027 third sales phase | Immediate search intent around a dated official sales window | FIFA owns the core announcement; generic summaries will be everywhere | Translate the phase into a plain buyer checklist and connect it to event/venue discovery without pretending to be the seller | Keep |
-| Group tickets | Recurring pain for families and friend groups | Generic advice exists | Seat-map, transfer, accessibility, and split-order checklist tied to venue pages | Keep |
-| Last-minute holiday tickets | Seasonal urgency and practical buyer anxiety | Broad holiday listicles are crowded | Focus on delivery and entry failure modes, not vague “deals” | Keep |
-| New Year's Eve tickets | Seasonal event-search intent | Competitive but fragmented by city and venue | City/category pages plus a same-ticket, same-terms comparison framework | Keep |
+| New Year's Eve tickets | Immediate seasonal search intent | Competitive and fragmented by city | Event discovery plus venue and entry guidance | Keep |
+| Group tickets | Recurring pain for families and friends | Generic advice is common | Seat-map, transfer, accessibility, and split-order checklist | Keep |
+| Last-minute holiday tickets | High urgency during the final holiday week | Many listicles promise vague “deals” | Focus on delivery and entry failure modes | Keep |
+| January concert presales | Timely gap while the major concert calendar is quiet | News is thin, but preparation advice is useful | Onsale discovery and time-zone/account checklist | Keep |
 
-## Sunday audit — December 20
+## Sunday audit — December 27
 
-- Reviewed the December 14–17 queued blog drafts. No copy edits were necessary for product-status compliance; their CTAs stay within event discovery, onsale details, venue guidance, and seller-checkout verification.
-- Reviewed the December 18 TD Garden and December 19 Toyota Center refresh proposals. They remain proposals only; no `web/src/` files were edited.
-- The committed `marketing-agents/content-calendar.json` currently stops at December 12, even though the weekly editorial plan covers December 14–20. Treat that as a calendar-maintenance issue: reconcile the JSON before relying on it for scheduling or performance review.
-- The December 20 SEO request about World Cup 2026 source-copy cleanup is correctly framed as an internal proposal. It should not become a public article and should not be applied during this content run.
-- No TicketScan-derived price claim was used in this plan. “All-in total” and “lowest-looking” language, where relevant, is general consumer advice and must not be attributed to TicketScan data.
+- Reviewed the Dec. 21 Women's World Cup 2027 draft, Dec. 22 January presale draft, Dec. 23 NFL holiday draft, and Dec. 24 primary-versus-resale comparison. No copy edits were necessary for product-status compliance; their CTAs stay within event discovery, onsale details, venue guidance, and seller-checkout verification.
+- Reviewed the Dec. 25 and Dec. 26 venue refresh proposals. They remain proposals only, and no `web/src/` files were edited.
+- `marketing-agents/content-calendar.json` stops at December 12 even though the output folder contains the Dec. 21–27 editorial run. This is a scheduling and reporting gap. Reconcile the JSON before using it for performance review or automated posting.
+- The older `content-calendar-2weeks.json` contains unsupported historical price, alert, and tracking claims. Treat it as stale archive material, not publishable copy or a source for new posts.
+- No TicketScan-derived price claim was used in this week's reviewed drafts or next week's plan. “All-in total” remains general consumer advice and is not attributed to TicketScan data.
 
 ## Handoffs
 
-- Email Agent: the Monday FIFA checklist can be adapted into a short “before the queue opens” email, but link to FIFA for purchase and do not promise inventory or alerts.
-- SEO Agent: prioritize `women's world cup 2027 tickets december 21`, `how to buy tickets for a group`, and `last-minute holiday event tickets`; avoid creating a second generic presale article that cannibalizes the December 15 piece.
-- Social Agent: use the December 20 hook as a short deadline reminder with the Rio/CET conversion and an unauthorized-seller warning.
+- Email Agent: turn the January presale preparation piece into a short checklist email. Link to official artist and venue sale pages; do not promise inventory or alerts.
+- SEO Agent: prioritize `New Year's Eve tickets`, `how to buy tickets for a group`, `last-minute holiday event tickets`, and `January 2027 concert presales`. Avoid another generic “cheap tickets” article.
+- Social Agent: use today's NFL/NBA event-day checklist hook and the Dec. 31 presale-prep angle. Keep copy focused on event details, delivery, entry, and checkout verification.
 
-## Sources for Monday's timely piece
+## Sources for next week's timely angle
 
-- [FIFA: Over one million FIFA Women's World Cup 2027 tickets sold](https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/articles/over-one-million-tickets-sold)
-- [FIFA ticketing FAQ: sales phases and opening times](https://gpcustomersupportfwwc2027.tickets.fifa.com/hc/en-gb/articles/40885116402205-2-When-will-the-FIFA-Women-s-World-Cup-Brazil-2027-sales-phases-open-and-close)
+- [Concerts Onsale: holiday lull and January return](https://concertsonsale.com/)
+- [NFL Week 16 schedule announcement](https://media.nfl.com/content/dam/communications/documents/2026/Week%2016%20Schedule%20Announcement.pdf)
+- [2026–27 NBA regular-season schedule](https://cdn.nba.com/manage/2026/08/2026-27-NBA-Regular-Season-Schedule-By-Date-1.pdf)

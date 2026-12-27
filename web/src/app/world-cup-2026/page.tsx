@@ -117,7 +117,7 @@ export default function WorldCup2026Page() {
               June 11 - July 19, 2026
             </div>
             <h1 className="font-heading text-4xl md:text-6xl font-bold mb-6">
-              2026 FIFA World Cup Tickets
+              2026 FIFA World Cup: Schedule, Results &amp; Host Venues
             </h1>
             <p className="text-xl text-green-100 max-w-3xl mx-auto mb-8">
               The biggest World Cup in history has wrapped. Browse every match and result, and guides to all 16 host stadiums across the USA, Canada and Mexico.
