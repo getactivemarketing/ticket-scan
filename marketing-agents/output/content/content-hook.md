@@ -1,13 +1,10 @@
-## Today's Content Hook — 2026-12-28
+## Today's Content Hook — 2026-12-29
+**Topic:** The holiday ticket calendar is unusually quiet, but added concert dates are still creating fresh buying decisions. U2's official site recently added five North American stadium shows to its 2027 tour, including extra dates at Hard Rock Stadium, MetLife Stadium, Rogers Stadium, Gillette Stadium, and SoFi Stadium.
+**Angle:** Use the holiday lull to explain how fans should evaluate a newly added date: confirm the official onsale window, compare equivalent seats and all-in totals, and avoid panic-buying a resale listing just because the first date sold quickly.
+**Target keyword:** how to buy tickets for an added concert date
+**Content type:** Blog post
+**Priority:** Medium
 
-**Topic:** The post-Christmas event rush is still live: the Giants visit the Lions at Ford Field tonight at 8:15 p.m. ET, while the NBA has four games on the Monday slate, including Cavaliers at Celtics and Warriors at the Suns.
-
-**Angle:** Use the busy holiday-week calendar to remind last-minute buyers that the event details matter as much as the seat: confirm the date, venue, start time, delivery method, entry rules, and all-in checkout total. TicketScan can help fans find the event and venue information; the seller's current page controls inventory and purchase terms.
-
-**Target keyword:** December 28 2026 tickets
-
-**Content type:** Social snippet / event-day ticket checklist
-
-**Priority:** High
-
-**Sources:** [NFL Week 16 schedule](https://www.nfl.com/news/nfl-how-to-watch-week-16-nfl-games-schedule-christmas-game-details-and-more), [NBA December 28 schedule](https://www.nba.com/schedule/2026)
+**Sources:**
+- [U2: Five more shows in North America](https://www.u2.com/blogs/news/six-more-shows-in-north-america)
+- [Concerts Onsale: current holiday presale calendar](https://concertsonsale.com/presales-this-week/)
