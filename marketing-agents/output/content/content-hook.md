@@ -1,10 +1,7 @@
-## Today's Content Hook — 2026-12-29
-**Topic:** The holiday ticket calendar is unusually quiet, but added concert dates are still creating fresh buying decisions. U2's official site recently added five North American stadium shows to its 2027 tour, including extra dates at Hard Rock Stadium, MetLife Stadium, Rogers Stadium, Gillette Stadium, and SoFi Stadium.
-**Angle:** Use the holiday lull to explain how fans should evaluate a newly added date: confirm the official onsale window, compare equivalent seats and all-in totals, and avoid panic-buying a resale listing just because the first date sold quickly.
-**Target keyword:** how to buy tickets for an added concert date
+## Today's Content Hook — 2026-12-30
+**Topic:** The holiday ticket calendar is still busy today, but many new concert onsales are expected to resume after New Year's; Phish's four-night Madison Square Garden run is a high-profile example of the holiday rush.
+**Angle:** Use the short quiet window to prepare for January onsales: confirm official dates, compare seller links, understand venue layouts, and check the all-in total before buying.
+**Target keyword:** January 2027 concert ticket presales
 **Content type:** Blog post
-**Priority:** Medium
+**Priority:** High
 
-**Sources:**
-- [U2: Five more shows in North America](https://www.u2.com/blogs/news/six-more-shows-in-north-america)
-- [Concerts Onsale: current holiday presale calendar](https://concertsonsale.com/presales-this-week/)
