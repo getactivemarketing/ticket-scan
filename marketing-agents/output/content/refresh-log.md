@@ -55,3 +55,7 @@
 ## December 26, 2026
 
 - Added [2026-12-26-mortgage-matchup-center.md](refresh-proposals/2026-12-26-mortgage-matchup-center.md), proposing removal of the unavailable TicketScan tracking claim from `/venues/footprint-center`, current-name/search-term clarification, and a reviewer-applied FAQ using official Phoenix Suns and Ticketmaster sources.
+
+## January 1, 2027
+
+- Added [2027-01-01-american-airlines-center.md](refresh-proposals/2027-01-01-american-airlines-center.md), proposing removal of stale upper-level value language and the unavailable TicketScan tracking claim from `/venues/american-airlines-center`, plus official event-specific seating-map and security-screening guidance.

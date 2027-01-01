@@ -1,15 +1,10 @@
 {
-  "generatedAt": "2026-12-31T11:11:31.159Z",
+  "generatedAt": "2027-01-01T11:11:22.317Z",
   "threshold": 5,
   "combos": [
     {
       "city": "atlanta",
       "category": "comedy",
-      "eventCount": 50
-    },
-    {
-      "city": "atlanta",
-      "category": "concerts",
       "eventCount": 50
     },
     {
@@ -343,6 +338,16 @@
       "eventCount": 50
     },
     {
+      "city": "atlanta",
+      "category": "concerts",
+      "eventCount": 49
+    },
+    {
+      "city": "chicago",
+      "category": "concerts",
+      "eventCount": 49
+    },
+    {
       "city": "milwaukee",
       "category": "concerts",
       "eventCount": 49
@@ -363,14 +368,14 @@
       "eventCount": 48
     },
     {
-      "city": "washington-dc",
-      "category": "concerts",
+      "city": "new-york",
+      "category": "theater",
       "eventCount": 48
     },
     {
-      "city": "chicago",
+      "city": "washington-dc",
       "category": "concerts",
-      "eventCount": 47
+      "eventCount": 48
     },
     {
       "city": "las-vegas",
@@ -388,19 +393,14 @@
       "eventCount": 46
     },
     {
-      "city": "new-york",
-      "category": "concerts",
-      "eventCount": 46
-    },
-    {
-      "city": "new-york",
-      "category": "theater",
-      "eventCount": 44
-    },
-    {
       "city": "toronto",
       "category": "theater",
-      "eventCount": 44
+      "eventCount": 45
+    },
+    {
+      "city": "new-york",
+      "category": "concerts",
+      "eventCount": 43
     },
     {
       "city": "new-york",
@@ -418,12 +418,12 @@
       "eventCount": 40
     },
     {
-      "city": "detroit",
+      "city": "milwaukee",
       "category": "comedy",
       "eventCount": 35
     },
     {
-      "city": "orlando",
+      "city": "detroit",
       "category": "comedy",
       "eventCount": 34
     },
@@ -433,13 +433,13 @@
       "eventCount": 32
     },
     {
-      "city": "los-angeles",
-      "category": "comedy",
-      "eventCount": 31
-    },
-    {
       "city": "new-york",
       "category": "nhl",
+      "eventCount": 30
+    },
+    {
+      "city": "orlando",
+      "category": "comedy",
       "eventCount": 30
     },
     {
@@ -453,7 +453,7 @@
       "eventCount": 28
     },
     {
-      "city": "milwaukee",
+      "city": "los-angeles",
       "category": "comedy",
       "eventCount": 28
     },
@@ -475,7 +475,7 @@
     {
       "city": "atlanta",
       "category": "nba",
-      "eventCount": 26
+      "eventCount": 25
     },
     {
       "city": "brooklyn",
@@ -548,18 +548,8 @@
       "eventCount": 24
     },
     {
-      "city": "phoenix",
-      "category": "nba",
-      "eventCount": 24
-    },
-    {
       "city": "miami",
       "category": "tennis",
-      "eventCount": 23
-    },
-    {
-      "city": "minneapolis",
-      "category": "nba",
       "eventCount": 23
     },
     {
@@ -568,7 +558,7 @@
       "eventCount": 23
     },
     {
-      "city": "sacramento",
+      "city": "phoenix",
       "category": "nba",
       "eventCount": 23
     },
@@ -578,8 +568,8 @@
       "eventCount": 22
     },
     {
-      "city": "las-vegas",
-      "category": "nhl",
+      "city": "minneapolis",
+      "category": "nba",
       "eventCount": 22
     },
     {
@@ -588,23 +578,18 @@
       "eventCount": 22
     },
     {
+      "city": "sacramento",
+      "category": "nba",
+      "eventCount": 22
+    },
+    {
       "city": "seattle",
       "category": "nhl",
       "eventCount": 22
     },
     {
-      "city": "dallas",
+      "city": "las-vegas",
       "category": "nhl",
-      "eventCount": 21
-    },
-    {
-      "city": "detroit",
-      "category": "nhl",
-      "eventCount": 21
-    },
-    {
-      "city": "new-orleans",
-      "category": "nba",
       "eventCount": 21
     },
     {
@@ -618,6 +603,21 @@
       "eventCount": 21
     },
     {
+      "city": "dallas",
+      "category": "nhl",
+      "eventCount": 20
+    },
+    {
+      "city": "detroit",
+      "category": "nhl",
+      "eventCount": 20
+    },
+    {
+      "city": "new-orleans",
+      "category": "nba",
+      "eventCount": 20
+    },
+    {
       "city": "newark",
       "category": "nhl",
       "eventCount": 20
@@ -628,12 +628,12 @@
       "eventCount": 18
     },
     {
-      "city": "orlando",
+      "city": "new-orleans",
       "category": "festivals",
-      "eventCount": 16
+      "eventCount": 15
     },
     {
-      "city": "new-orleans",
+      "city": "orlando",
       "category": "festivals",
       "eventCount": 15
     },
@@ -645,7 +645,7 @@
     {
       "city": "chicago",
       "category": "theater",
-      "eventCount": 11
+      "eventCount": 13
     },
     {
       "city": "las-vegas",
@@ -656,6 +656,11 @@
       "city": "orlando",
       "category": "soccer",
       "eventCount": 9
+    },
+    {
+      "city": "chicago",
+      "category": "family",
+      "eventCount": 8
     },
     {
       "city": "miami",
@@ -674,11 +679,6 @@
     },
     {
       "city": "chicago",
-      "category": "family",
-      "eventCount": 7
-    },
-    {
-      "city": "chicago",
       "category": "soccer",
       "eventCount": 7
     },
@@ -709,11 +709,6 @@
     },
     {
       "city": "washington-dc",
-      "category": "festivals",
-      "eventCount": 7
-    },
-    {
-      "city": "washington-dc",
       "category": "soccer",
       "eventCount": 7
     },
@@ -728,6 +723,11 @@
       "eventCount": 6
     },
     {
+      "city": "washington-dc",
+      "category": "festivals",
+      "eventCount": 6
+    },
+    {
       "city": "miami",
       "category": "festivals",
       "eventCount": 5
@@ -735,11 +735,6 @@
     {
       "city": "newark",
       "category": "college-football",
-      "eventCount": 5
-    },
-    {
-      "city": "toronto",
-      "category": "festivals",
       "eventCount": 5
     }
   ]

@@ -1,212 +1,227 @@
 [
   {
-    "id": "2026-12-01-twitter-fees",
-    "platform": "twitter",
-    "scheduledTime": "2026-12-01T09:00:00-05:00",
-    "text": "The ticket price isn't the final price. Fees can show up late enough to make a cheap seat look suspicious. Check the all-in total before you get attached. Just checked -- ticketscan.io",
-    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-01-twitter-fees.png"]
-  },
-  {
-    "id": "2026-12-01-threads-ticket-checklist",
-    "platform": "threads",
-    "scheduledTime": "2026-12-01T09:30:00-05:00",
-    "text": "Before buying a ticket, check the exact section and row, the delivery date, the all-in total, and whether the listing is speculative. Five minutes here can save a very annoying email later. ticketscan.io",
-    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-01-threads-ticket-checklist.png"]
-  },
-  {
-    "id": "2026-12-01-instagram-metlife-guide",
-    "platform": "instagram",
-    "scheduledTime": "2026-12-01T11:00:00-05:00",
-    "text": "MetLife Stadium gets World Cup 2026 matches, and the venue itself is worth studying before you shop. Check the section map, understand the sightline tradeoffs, and confirm the entry details for your event. The stadium guide is at ticketscan.io. ⚽🏟️\n\n#WorldCup2026 #MetLifeStadium #TicketTips #NJEvents #TicketScan",
-    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-01-instagram-metlife-guide.png"]
-  },
-  {
-    "id": "2026-12-01-twitter-speculative-listings",
-    "platform": "twitter",
-    "scheduledTime": "2026-12-01T13:00:00-05:00",
-    "text": "A listing can look perfectly real and still be speculative. Check whether the seller has the ticket in hand, when delivery happens, and what the platform promises if the listing falls apart. ticketscan.io",
-    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-01-twitter-speculative-listings.png"]
-  },
-  {
-    "id": "2026-12-01-twitter-onsale-checklist",
-    "platform": "twitter",
-    "scheduledTime": "2026-12-01T17:00:00-05:00",
-    "text": "Onsale time is easy to forget until the good seats are gone. Save the date, check whether there's a presale, and sign in early. TicketScan shows event and onsale details in one place. ticketscan.io",
-    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-01-twitter-onsale-checklist.png"]
-  },
-  {
     "id": "2026-12-05-twitter-fees",
     "platform": "twitter",
     "scheduledTime": "2026-12-05T09:00:00-05:00",
     "text": "The number on the listing is not the number you pay. Check the all-in total before you get attached to a seat. Ticket fees love a late plot twist. ticketscan.io",
-    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-05-twitter-fees.png"]
+    "mediaUrls": [
+      "https://www.ticketscan.io/social/generated/2026-12-05-twitter-fees.png"
+    ]
   },
   {
     "id": "2026-12-05-threads-ticket-checklist",
     "platform": "threads",
     "scheduledTime": "2026-12-05T09:30:00-05:00",
     "text": "Before buying, zoom in on the section and row, check the delivery date, read the all-in total, and see whether the listing is speculative. Five minutes here beats a very annoying support email later. ticketscan.io",
-    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-05-threads-ticket-checklist.png"]
+    "mediaUrls": [
+      "https://www.ticketscan.io/social/generated/2026-12-05-threads-ticket-checklist.png"
+    ]
   },
   {
     "id": "2026-12-05-instagram-world-cup-guide",
     "platform": "instagram",
     "scheduledTime": "2026-12-05T11:00:00-05:00",
     "text": "Planning for a World Cup match? Start with the venue, not the hype. Check the section map, learn the entry points, and figure out your transit plan before you shop for a seat. MetLife Stadium's guide is at ticketscan.io. ⚽🏟️\n\n#WorldCup2026 #MetLifeStadium #TicketTips #NJEvents #TicketScan",
-    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-05-instagram-world-cup-guide.png"]
+    "mediaUrls": [
+      "https://www.ticketscan.io/social/generated/2026-12-05-instagram-world-cup-guide.png"
+    ]
   },
   {
     "id": "2026-12-05-twitter-presale",
     "platform": "twitter",
     "scheduledTime": "2026-12-05T13:00:00-05:00",
     "text": "Presales are easy to miss, then somehow everyone else has the code. Save the onsale date, check the presale window, and log in early. TicketScan puts those event details in one place. ticketscan.io",
-    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-05-twitter-presale.png"]
+    "mediaUrls": [
+      "https://www.ticketscan.io/social/generated/2026-12-05-twitter-presale.png"
+    ]
   },
   {
     "id": "2026-12-05-twitter-speculative",
     "platform": "twitter",
     "scheduledTime": "2026-12-05T17:00:00-05:00",
     "text": "A resale listing can look polished and still be speculative. Check whether the seller has the ticket, when delivery happens, and what the platform promises if the listing falls apart. ticketscan.io",
-    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-05-twitter-speculative.png"]
+    "mediaUrls": [
+      "https://www.ticketscan.io/social/generated/2026-12-05-twitter-speculative.png"
+    ]
   },
   {
     "id": "2026-12-07-twitter-fees",
     "platform": "twitter",
     "scheduledTime": "2026-12-07T09:00:00-05:00",
     "text": "The number on the listing is not the number you pay. Check the all-in total before you get attached to a seat. Ticket fees love a late plot twist. ticketscan.io",
-    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-07-twitter-fees.png"]
+    "mediaUrls": [
+      "https://www.ticketscan.io/social/generated/2026-12-07-twitter-fees.png"
+    ]
   },
   {
     "id": "2026-12-07-threads-listing-check",
     "platform": "threads",
     "scheduledTime": "2026-12-07T09:30:00-05:00",
     "text": "A resale listing can look polished and still be speculative. Check whether the seller has the ticket, when delivery happens, and what the platform promises if the listing falls apart. ticketscan.io",
-    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-07-threads-listing-check.png"]
+    "mediaUrls": [
+      "https://www.ticketscan.io/social/generated/2026-12-07-threads-listing-check.png"
+    ]
   },
   {
     "id": "2026-12-07-instagram-metlife-guide",
     "platform": "instagram",
     "scheduledTime": "2026-12-07T11:00:00-05:00",
     "text": "MetLife Stadium is hosting 2026 World Cup matches, so the section map matters before you shop. Check the seating tiers, plan your entry, and sort out transit before match day turns the area into a very large group project. The guide is at ticketscan.io. ⚽🏟️\n\n#WorldCup2026 #MetLifeStadium #TicketTips #NJEvents #TicketScan",
-    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-07-instagram-metlife-guide.png"]
+    "mediaUrls": [
+      "https://www.ticketscan.io/social/generated/2026-12-07-instagram-metlife-guide.png"
+    ]
   },
   {
     "id": "2026-12-07-twitter-presale",
     "platform": "twitter",
     "scheduledTime": "2026-12-07T13:00:00-05:00",
     "text": "Presales are easy to miss, then somehow everyone else has the code. Save the onsale date, check the presale window, and log in early. TicketScan puts those event details in one place. ticketscan.io",
-    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-07-twitter-presale.png"]
+    "mediaUrls": [
+      "https://www.ticketscan.io/social/generated/2026-12-07-twitter-presale.png"
+    ]
   },
   {
     "id": "2026-12-07-twitter-speculative",
     "platform": "twitter",
     "scheduledTime": "2026-12-07T17:00:00-05:00",
     "text": "A resale listing can look polished and still be speculative. Check whether the seller has the ticket, when delivery happens, and what the platform promises if the listing falls apart. ticketscan.io",
-    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-07-twitter-speculative.png"]
+    "mediaUrls": [
+      "https://www.ticketscan.io/social/generated/2026-12-07-twitter-speculative.png"
+    ]
   },
   {
     "id": "2026-12-09-twitter-fees",
     "platform": "twitter",
     "scheduledTime": "2026-12-09T09:00:00-05:00",
     "text": "A $90 ticket can turn into a $118 ticket at checkout. The fee screen is where the plot twist lives, so check the all-in total before you get attached to the seat. ticketscan.io",
-    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-09-twitter-fees.png"]
+    "mediaUrls": [
+      "https://www.ticketscan.io/social/generated/2026-12-09-twitter-fees.png"
+    ]
   },
   {
     "id": "2026-12-09-threads-listing-check",
     "platform": "threads",
     "scheduledTime": "2026-12-09T09:30:00-05:00",
     "text": "A resale listing can look polished and still be speculative. Check whether the seller has the ticket, when delivery happens, and what happens if that delivery date slips. Five minutes of checking beats a very annoying support email later. ticketscan.io",
-    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-09-threads-listing-check.png"]
+    "mediaUrls": [
+      "https://www.ticketscan.io/social/generated/2026-12-09-threads-listing-check.png"
+    ]
   },
   {
     "id": "2026-12-09-instagram-world-cup-guide",
     "platform": "instagram",
     "scheduledTime": "2026-12-09T11:00:00-05:00",
     "text": "MetLife Stadium is a big place to improvise. Before a World Cup match, check the section map, learn your entry gate, and sort out transit while the plan is still calm. The stadium guide is at ticketscan.io. ⚽🏟️\n\n#WorldCup2026 #MetLifeStadium #TicketTips #NJEvents #TicketScan",
-    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-09-instagram-world-cup-guide.png"]
+    "mediaUrls": [
+      "https://www.ticketscan.io/social/generated/2026-12-09-instagram-world-cup-guide.png"
+    ]
   },
   {
     "id": "2026-12-09-twitter-presale",
     "platform": "twitter",
     "scheduledTime": "2026-12-09T13:00:00-05:00",
     "text": "The onsale date is useful. The presale window is the part people forget. Save both, sign in early, and keep the code somewhere you can actually find it. TicketScan shows event and onsale details in one place. ticketscan.io",
-    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-09-twitter-presale.png"]
+    "mediaUrls": [
+      "https://www.ticketscan.io/social/generated/2026-12-09-twitter-presale.png"
+    ]
   },
   {
     "id": "2026-12-09-twitter-speculative",
     "platform": "twitter",
     "scheduledTime": "2026-12-09T17:00:00-05:00",
     "text": "Before buying a resale ticket, look at the delivery date. If the seller does not have the ticket yet, that is useful information, not a footnote. ticketscan.io",
-    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-09-twitter-speculative.png"]
-  }
-  ,{
+    "mediaUrls": [
+      "https://www.ticketscan.io/social/generated/2026-12-09-twitter-speculative.png"
+    ]
+  },
+  {
     "id": "2026-12-12-twitter-fees",
     "platform": "twitter",
     "scheduledTime": "2026-12-12T09:00:00-05:00",
     "text": "The seat map is not the bill. Check the all-in total before you decide Section 112 is \"a steal.\" Ticket fees love arriving after you’ve emotionally adopted the seat. ticketscan.io",
-    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-12-twitter-fees.png"]
+    "mediaUrls": [
+      "https://www.ticketscan.io/social/generated/2026-12-12-twitter-fees.png"
+    ]
   },
   {
     "id": "2026-12-12-threads-delivery",
     "platform": "threads",
     "scheduledTime": "2026-12-12T09:30:00-05:00",
     "text": "I keep seeing resale listings with a delivery date weeks away. That doesn’t automatically make them bad, but it does mean you should read the platform’s delivery terms before paying. Five minutes of checking beats a support email later. ticketscan.io",
-    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-12-threads-delivery.png"]
+    "mediaUrls": [
+      "https://www.ticketscan.io/social/generated/2026-12-12-threads-delivery.png"
+    ]
   },
   {
     "id": "2026-12-12-instagram-kia-guide",
     "platform": "instagram",
     "scheduledTime": "2026-12-12T11:00:00-05:00",
     "text": "Kia Center is easy to underestimate on a generic map. Check the event-specific layout, note whether you’re in the lower bowl or upper level, and plan your entrance before you arrive. The venue guide is at ticketscan.io. 🏀🎟️\n\n#KiaCenter #OrlandoEvents #TicketTips #VenueGuide #TicketScan",
-    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-12-instagram-kia-guide.png"]
+    "mediaUrls": [
+      "https://www.ticketscan.io/social/generated/2026-12-12-instagram-kia-guide.png"
+    ]
   },
   {
     "id": "2026-12-12-twitter-presale",
     "platform": "twitter",
     "scheduledTime": "2026-12-12T13:00:00-05:00",
     "text": "Wednesday onsale? Put the presale time in your calendar too. The window can open before general sale, and \"I’ll remember\" is how good seats become a history lesson. TicketScan shows the dates. ticketscan.io",
-    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-12-twitter-presale.png"]
+    "mediaUrls": [
+      "https://www.ticketscan.io/social/generated/2026-12-12-twitter-presale.png"
+    ]
   },
   {
     "id": "2026-12-12-twitter-speculative",
     "platform": "twitter",
     "scheduledTime": "2026-12-12T17:00:00-05:00",
     "text": "Resale listing says \"mobile transfer\" but delivery is next month? Read that line twice. A listing can be real and still not be in the seller’s hands yet. ticketscan.io",
-    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-12-twitter-speculative.png"]
-  }
-  ,{
+    "mediaUrls": [
+      "https://www.ticketscan.io/social/generated/2026-12-12-twitter-speculative.png"
+    ]
+  },
+  {
     "id": "2026-12-27-twitter-all-in-total",
     "platform": "twitter",
     "scheduledTime": "2026-12-27T09:00:00-05:00",
     "text": "A $90 ticket can become a $118 ticket at checkout. The fee screen is where the plot twist lives, so check the all-in total before you get attached to the seat. ticketscan.io",
-    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-27-twitter-all-in-total.png"]
+    "mediaUrls": [
+      "https://www.ticketscan.io/social/generated/2026-12-27-twitter-all-in-total.png"
+    ]
   },
   {
     "id": "2026-12-27-threads-row-check",
     "platform": "threads",
     "scheduledTime": "2026-12-27T09:30:00-05:00",
     "text": "The section gets all the attention, but the row matters too. Check the exact row, the view notes, and the all-in total before you decide a seat is worth it. ticketscan.io",
-    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-27-threads-row-check.png"]
+    "mediaUrls": [
+      "https://www.ticketscan.io/social/generated/2026-12-27-threads-row-check.png"
+    ]
   },
   {
     "id": "2026-12-27-instagram-metlife-guide",
     "platform": "instagram",
     "scheduledTime": "2026-12-27T11:00:00-05:00",
     "text": "MetLife Stadium seats 82,500, and Route 3 traffic has no sympathy. Before an event, check the section map, note your gate, and look at NJ Transit’s event-day train option from Secaucus to Meadowlands Station. The venue guide is at ticketscan.io. 🏟️\n\n#MetLifeStadium #NJEvents #TicketTips #VenueGuide #TicketScan",
-    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-27-instagram-metlife-guide.png"]
+    "mediaUrls": [
+      "https://www.ticketscan.io/social/generated/2026-12-27-instagram-metlife-guide.png"
+    ]
   },
   {
     "id": "2026-12-27-twitter-presale-window",
     "platform": "twitter",
     "scheduledTime": "2026-12-27T13:00:00-05:00",
     "text": "Onsale date saved? Add the presale window too. The code is useless if you remember it after the seats are gone. TicketScan shows event and onsale details in one place. ticketscan.io",
-    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-27-twitter-presale-window.png"]
+    "mediaUrls": [
+      "https://www.ticketscan.io/social/generated/2026-12-27-twitter-presale-window.png"
+    ]
   },
   {
     "id": "2026-12-27-twitter-delivery-date",
     "platform": "twitter",
     "scheduledTime": "2026-12-27T17:00:00-05:00",
     "text": "Mobile transfer next month? Read the delivery terms before paying. A listing can be real and still not be in the seller’s hands yet. ticketscan.io",
-    "mediaUrls": ["https://www.ticketscan.io/social/generated/2026-12-27-twitter-delivery-date.png"]
+    "mediaUrls": [
+      "https://www.ticketscan.io/social/generated/2026-12-27-twitter-delivery-date.png"
+    ]
   }
 ]
