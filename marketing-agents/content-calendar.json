@@ -223,5 +223,50 @@
     "mediaUrls": [
       "https://www.ticketscan.io/social/generated/2026-12-27-twitter-delivery-date.png"
     ]
+  },
+  {
+    "id": "2027-01-02-twitter-all-in-total",
+    "platform": "twitter",
+    "scheduledTime": "2027-01-02T09:00:00-05:00",
+    "text": "A $90 ticket can become a $118 ticket at checkout. The fee screen is where the plot twist lives, so check the all-in total before you get attached to the seat. ticketscan.io",
+    "mediaUrls": [
+      "https://www.ticketscan.io/social/generated/2027-01-02-twitter-all-in-total.png"
+    ]
+  },
+  {
+    "id": "2027-01-02-threads-presale-window",
+    "platform": "threads",
+    "scheduledTime": "2027-01-02T09:30:00-05:00",
+    "text": "Onsale date saved? Save the presale window too. A code only helps if you show up while it works. TicketScan puts event and onsale details in one place. ticketscan.io",
+    "mediaUrls": [
+      "https://www.ticketscan.io/social/generated/2027-01-02-threads-presale-window.png"
+    ]
+  },
+  {
+    "id": "2027-01-02-instagram-sofi-guide",
+    "platform": "instagram",
+    "scheduledTime": "2027-01-02T11:00:00-05:00",
+    "text": "SoFi Stadium seats 70,000 for Rams and Chargers games. The map can change by event, so check the chart attached to your concert or game before you lock in a section. Lower-level sections carry a C prefix, and Downtown Inglewood is served by LA Metro's K Line. More venue details at ticketscan.io. 🏟️🎟️\n\n#SoFiStadium #LosAngelesEvents #TicketTips #VenueGuide #TicketScan",
+    "mediaUrls": [
+      "https://www.ticketscan.io/social/generated/2027-01-02-instagram-sofi-guide.png"
+    ]
+  },
+  {
+    "id": "2027-01-02-twitter-presale-window",
+    "platform": "twitter",
+    "scheduledTime": "2027-01-02T13:00:00-05:00",
+    "text": "Onsale date saved? Add the presale window too. The code is useless if you remember it after the seats are gone. TicketScan shows event and onsale details in one place. ticketscan.io",
+    "mediaUrls": [
+      "https://www.ticketscan.io/social/generated/2027-01-02-twitter-presale-window.png"
+    ]
+  },
+  {
+    "id": "2027-01-02-twitter-delivery-terms",
+    "platform": "twitter",
+    "scheduledTime": "2027-01-02T17:00:00-05:00",
+    "text": "Mobile transfer next month? Read the delivery terms before paying. A listing can be real and still not be in the seller's hands yet. ticketscan.io",
+    "mediaUrls": [
+      "https://www.ticketscan.io/social/generated/2027-01-02-twitter-delivery-terms.png"
+    ]
   }
 ]

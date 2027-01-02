@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T11:11:22.317Z",
+  "generatedAt": "2027-01-02T11:15:14.616Z",
   "threshold": 5,
   "combos": [
     {
@@ -59,291 +59,291 @@
     },
     {
       "city": "chicago",
-      "category": "mlb",
-      "eventCount": 50
-    },
-    {
-      "city": "dallas",
-      "category": "comedy",
-      "eventCount": 50
-    },
-    {
-      "city": "dallas",
       "category": "concerts",
       "eventCount": 50
-    },
-    {
-      "city": "dallas",
-      "category": "theater",
-      "eventCount": 50
-    },
-    {
-      "city": "denver",
-      "category": "comedy",
-      "eventCount": 50
-    },
-    {
-      "city": "denver",
-      "category": "concerts",
-      "eventCount": 50
-    },
-    {
-      "city": "denver",
-      "category": "family",
-      "eventCount": 50
-    },
-    {
-      "city": "denver",
-      "category": "theater",
-      "eventCount": 50
-    },
-    {
-      "city": "detroit",
-      "category": "concerts",
-      "eventCount": 50
-    },
-    {
-      "city": "detroit",
-      "category": "mlb",
-      "eventCount": 50
-    },
-    {
-      "city": "houston",
-      "category": "comedy",
-      "eventCount": 50
-    },
-    {
-      "city": "houston",
-      "category": "concerts",
-      "eventCount": 50
-    },
-    {
-      "city": "houston",
-      "category": "mlb",
-      "eventCount": 50
-    },
-    {
-      "city": "houston",
-      "category": "theater",
-      "eventCount": 50
-    },
-    {
-      "city": "las-vegas",
-      "category": "comedy",
-      "eventCount": 50
-    },
-    {
-      "city": "las-vegas",
-      "category": "family",
-      "eventCount": 50
-    },
-    {
-      "city": "las-vegas",
-      "category": "theater",
-      "eventCount": 50
-    },
-    {
-      "city": "los-angeles",
-      "category": "concerts",
-      "eventCount": 50
-    },
-    {
-      "city": "los-angeles",
-      "category": "mlb",
-      "eventCount": 50
-    },
-    {
-      "city": "los-angeles",
-      "category": "theater",
-      "eventCount": 50
-    },
-    {
-      "city": "miami",
-      "category": "concerts",
-      "eventCount": 50
-    },
-    {
-      "city": "miami",
-      "category": "mlb",
-      "eventCount": 50
-    },
-    {
-      "city": "miami",
-      "category": "theater",
-      "eventCount": 50
-    },
-    {
-      "city": "milwaukee",
-      "category": "mlb",
-      "eventCount": 50
-    },
-    {
-      "city": "milwaukee",
-      "category": "theater",
-      "eventCount": 50
-    },
-    {
-      "city": "minneapolis",
-      "category": "comedy",
-      "eventCount": 50
-    },
-    {
-      "city": "minneapolis",
-      "category": "concerts",
-      "eventCount": 50
-    },
-    {
-      "city": "minneapolis",
-      "category": "mlb",
-      "eventCount": 50
-    },
-    {
-      "city": "new-orleans",
-      "category": "concerts",
-      "eventCount": 50
-    },
-    {
-      "city": "new-orleans",
-      "category": "theater",
-      "eventCount": 50
-    },
-    {
-      "city": "new-york",
-      "category": "family",
-      "eventCount": 50
-    },
-    {
-      "city": "newark",
-      "category": "concerts",
-      "eventCount": 50
-    },
-    {
-      "city": "newark",
-      "category": "theater",
-      "eventCount": 50
-    },
-    {
-      "city": "orlando",
-      "category": "concerts",
-      "eventCount": 50
-    },
-    {
-      "city": "orlando",
-      "category": "theater",
-      "eventCount": 50
-    },
-    {
-      "city": "philadelphia",
-      "category": "comedy",
-      "eventCount": 50
-    },
-    {
-      "city": "philadelphia",
-      "category": "concerts",
-      "eventCount": 50
-    },
-    {
-      "city": "philadelphia",
-      "category": "mlb",
-      "eventCount": 50
-    },
-    {
-      "city": "philadelphia",
-      "category": "theater",
-      "eventCount": 50
-    },
-    {
-      "city": "phoenix",
-      "category": "theater",
-      "eventCount": 50
-    },
-    {
-      "city": "sacramento",
-      "category": "comedy",
-      "eventCount": 50
-    },
-    {
-      "city": "sacramento",
-      "category": "concerts",
-      "eventCount": 50
-    },
-    {
-      "city": "sacramento",
-      "category": "theater",
-      "eventCount": 50
-    },
-    {
-      "city": "san-francisco",
-      "category": "comedy",
-      "eventCount": 50
-    },
-    {
-      "city": "san-francisco",
-      "category": "concerts",
-      "eventCount": 50
-    },
-    {
-      "city": "san-francisco",
-      "category": "mlb",
-      "eventCount": 50
-    },
-    {
-      "city": "san-francisco",
-      "category": "theater",
-      "eventCount": 50
-    },
-    {
-      "city": "seattle",
-      "category": "comedy",
-      "eventCount": 50
-    },
-    {
-      "city": "seattle",
-      "category": "concerts",
-      "eventCount": 50
-    },
-    {
-      "city": "seattle",
-      "category": "mlb",
-      "eventCount": 50
-    },
-    {
-      "city": "seattle",
-      "category": "theater",
-      "eventCount": 50
-    },
-    {
-      "city": "toronto",
-      "category": "comedy",
-      "eventCount": 50
-    },
-    {
-      "city": "toronto",
-      "category": "concerts",
-      "eventCount": 50
-    },
-    {
-      "city": "washington-dc",
-      "category": "comedy",
-      "eventCount": 50
-    },
-    {
-      "city": "washington-dc",
-      "category": "mlb",
-      "eventCount": 50
-    },
-    {
-      "city": "washington-dc",
-      "category": "theater",
-      "eventCount": 50
-    },
-    {
-      "city": "atlanta",
-      "category": "concerts",
-      "eventCount": 49
     },
     {
       "city": "chicago",
+      "category": "mlb",
+      "eventCount": 50
+    },
+    {
+      "city": "dallas",
+      "category": "comedy",
+      "eventCount": 50
+    },
+    {
+      "city": "dallas",
+      "category": "concerts",
+      "eventCount": 50
+    },
+    {
+      "city": "dallas",
+      "category": "theater",
+      "eventCount": 50
+    },
+    {
+      "city": "denver",
+      "category": "comedy",
+      "eventCount": 50
+    },
+    {
+      "city": "denver",
+      "category": "concerts",
+      "eventCount": 50
+    },
+    {
+      "city": "denver",
+      "category": "family",
+      "eventCount": 50
+    },
+    {
+      "city": "denver",
+      "category": "theater",
+      "eventCount": 50
+    },
+    {
+      "city": "detroit",
+      "category": "concerts",
+      "eventCount": 50
+    },
+    {
+      "city": "detroit",
+      "category": "mlb",
+      "eventCount": 50
+    },
+    {
+      "city": "houston",
+      "category": "comedy",
+      "eventCount": 50
+    },
+    {
+      "city": "houston",
+      "category": "concerts",
+      "eventCount": 50
+    },
+    {
+      "city": "houston",
+      "category": "mlb",
+      "eventCount": 50
+    },
+    {
+      "city": "houston",
+      "category": "theater",
+      "eventCount": 50
+    },
+    {
+      "city": "las-vegas",
+      "category": "comedy",
+      "eventCount": 50
+    },
+    {
+      "city": "las-vegas",
+      "category": "family",
+      "eventCount": 50
+    },
+    {
+      "city": "las-vegas",
+      "category": "theater",
+      "eventCount": 50
+    },
+    {
+      "city": "los-angeles",
+      "category": "concerts",
+      "eventCount": 50
+    },
+    {
+      "city": "los-angeles",
+      "category": "mlb",
+      "eventCount": 50
+    },
+    {
+      "city": "los-angeles",
+      "category": "theater",
+      "eventCount": 50
+    },
+    {
+      "city": "miami",
+      "category": "concerts",
+      "eventCount": 50
+    },
+    {
+      "city": "miami",
+      "category": "mlb",
+      "eventCount": 50
+    },
+    {
+      "city": "miami",
+      "category": "theater",
+      "eventCount": 50
+    },
+    {
+      "city": "milwaukee",
+      "category": "mlb",
+      "eventCount": 50
+    },
+    {
+      "city": "milwaukee",
+      "category": "theater",
+      "eventCount": 50
+    },
+    {
+      "city": "minneapolis",
+      "category": "comedy",
+      "eventCount": 50
+    },
+    {
+      "city": "minneapolis",
+      "category": "concerts",
+      "eventCount": 50
+    },
+    {
+      "city": "minneapolis",
+      "category": "mlb",
+      "eventCount": 50
+    },
+    {
+      "city": "new-orleans",
+      "category": "concerts",
+      "eventCount": 50
+    },
+    {
+      "city": "new-orleans",
+      "category": "theater",
+      "eventCount": 50
+    },
+    {
+      "city": "new-york",
+      "category": "family",
+      "eventCount": 50
+    },
+    {
+      "city": "newark",
+      "category": "concerts",
+      "eventCount": 50
+    },
+    {
+      "city": "newark",
+      "category": "theater",
+      "eventCount": 50
+    },
+    {
+      "city": "orlando",
+      "category": "concerts",
+      "eventCount": 50
+    },
+    {
+      "city": "orlando",
+      "category": "theater",
+      "eventCount": 50
+    },
+    {
+      "city": "philadelphia",
+      "category": "comedy",
+      "eventCount": 50
+    },
+    {
+      "city": "philadelphia",
+      "category": "concerts",
+      "eventCount": 50
+    },
+    {
+      "city": "philadelphia",
+      "category": "mlb",
+      "eventCount": 50
+    },
+    {
+      "city": "philadelphia",
+      "category": "theater",
+      "eventCount": 50
+    },
+    {
+      "city": "phoenix",
+      "category": "theater",
+      "eventCount": 50
+    },
+    {
+      "city": "sacramento",
+      "category": "comedy",
+      "eventCount": 50
+    },
+    {
+      "city": "sacramento",
+      "category": "concerts",
+      "eventCount": 50
+    },
+    {
+      "city": "sacramento",
+      "category": "theater",
+      "eventCount": 50
+    },
+    {
+      "city": "san-francisco",
+      "category": "comedy",
+      "eventCount": 50
+    },
+    {
+      "city": "san-francisco",
+      "category": "concerts",
+      "eventCount": 50
+    },
+    {
+      "city": "san-francisco",
+      "category": "mlb",
+      "eventCount": 50
+    },
+    {
+      "city": "san-francisco",
+      "category": "theater",
+      "eventCount": 50
+    },
+    {
+      "city": "seattle",
+      "category": "comedy",
+      "eventCount": 50
+    },
+    {
+      "city": "seattle",
+      "category": "concerts",
+      "eventCount": 50
+    },
+    {
+      "city": "seattle",
+      "category": "mlb",
+      "eventCount": 50
+    },
+    {
+      "city": "seattle",
+      "category": "theater",
+      "eventCount": 50
+    },
+    {
+      "city": "toronto",
+      "category": "comedy",
+      "eventCount": 50
+    },
+    {
+      "city": "toronto",
+      "category": "concerts",
+      "eventCount": 50
+    },
+    {
+      "city": "washington-dc",
+      "category": "comedy",
+      "eventCount": 50
+    },
+    {
+      "city": "washington-dc",
+      "category": "mlb",
+      "eventCount": 50
+    },
+    {
+      "city": "washington-dc",
+      "category": "theater",
+      "eventCount": 50
+    },
+    {
+      "city": "atlanta",
       "category": "concerts",
       "eventCount": 49
     },
@@ -368,19 +368,14 @@
       "eventCount": 48
     },
     {
-      "city": "new-york",
-      "category": "theater",
+      "city": "las-vegas",
+      "category": "concerts",
       "eventCount": 48
     },
     {
       "city": "washington-dc",
       "category": "concerts",
       "eventCount": 48
-    },
-    {
-      "city": "las-vegas",
-      "category": "concerts",
-      "eventCount": 47
     },
     {
       "city": "detroit",
@@ -390,6 +385,11 @@
     {
       "city": "new-orleans",
       "category": "comedy",
+      "eventCount": 46
+    },
+    {
+      "city": "new-york",
+      "category": "concerts",
       "eventCount": 46
     },
     {
@@ -399,13 +399,13 @@
     },
     {
       "city": "new-york",
-      "category": "concerts",
-      "eventCount": 43
+      "category": "theater",
+      "eventCount": 44
     },
     {
       "city": "new-york",
       "category": "comedy",
-      "eventCount": 41
+      "eventCount": 42
     },
     {
       "city": "miami",
@@ -488,11 +488,6 @@
       "eventCount": 25
     },
     {
-      "city": "detroit",
-      "category": "nba",
-      "eventCount": 25
-    },
-    {
       "city": "new-york",
       "category": "nba",
       "eventCount": 25
@@ -504,11 +499,6 @@
     },
     {
       "city": "san-francisco",
-      "category": "nba",
-      "eventCount": 25
-    },
-    {
-      "city": "toronto",
       "category": "nba",
       "eventCount": 25
     },
@@ -528,7 +518,7 @@
       "eventCount": 24
     },
     {
-      "city": "houston",
+      "city": "detroit",
       "category": "nba",
       "eventCount": 24
     },
@@ -543,13 +533,23 @@
       "eventCount": 24
     },
     {
-      "city": "milwaukee",
+      "city": "toronto",
       "category": "nba",
       "eventCount": 24
     },
     {
+      "city": "houston",
+      "category": "nba",
+      "eventCount": 23
+    },
+    {
       "city": "miami",
       "category": "tennis",
+      "eventCount": 23
+    },
+    {
+      "city": "milwaukee",
+      "category": "nba",
       "eventCount": 23
     },
     {
@@ -561,11 +561,6 @@
       "city": "phoenix",
       "category": "nba",
       "eventCount": 23
-    },
-    {
-      "city": "chicago",
-      "category": "nhl",
-      "eventCount": 22
     },
     {
       "city": "minneapolis",
@@ -586,6 +581,11 @@
       "city": "seattle",
       "category": "nhl",
       "eventCount": 22
+    },
+    {
+      "city": "chicago",
+      "category": "nhl",
+      "eventCount": 21
     },
     {
       "city": "las-vegas",
@@ -628,6 +628,11 @@
       "eventCount": 18
     },
     {
+      "city": "chicago",
+      "category": "theater",
+      "eventCount": 16
+    },
+    {
       "city": "new-orleans",
       "category": "festivals",
       "eventCount": 15
@@ -641,11 +646,6 @@
       "city": "phoenix",
       "category": "mlb",
       "eventCount": 14
-    },
-    {
-      "city": "chicago",
-      "category": "theater",
-      "eventCount": 13
     },
     {
       "city": "las-vegas",

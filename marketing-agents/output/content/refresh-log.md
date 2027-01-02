@@ -59,3 +59,7 @@
 ## January 1, 2027
 
 - Added [2027-01-01-american-airlines-center.md](refresh-proposals/2027-01-01-american-airlines-center.md), proposing removal of stale upper-level value language and the unavailable TicketScan tracking claim from `/venues/american-airlines-center`, plus official event-specific seating-map and security-screening guidance.
+
+## January 2, 2027
+
+- Added [2027-01-02-sofi-stadium.md](refresh-proposals/2027-01-02-sofi-stadium.md), proposing removal of the unavailable TicketScan tracking claim from `/venues/sofi-stadium`, plus event-specific seating-map, clear-bag, and NFL postseason planning guidance sourced from SoFi Stadium and NFL pages.
